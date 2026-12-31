@@ -1,0 +1,12 @@
+metric,value,unit,scope
+Live closed-loop trials,168,trials,V4 independent vehicle evaluation
+Matched live scenarios,56,scenarios,V4 independent vehicle evaluation
+Short-history route progress,70.38327526132404,percent,Live matched evaluation
+V4 route progress,32.099303135888505,percent,Live matched evaluation
+V4 route progress difference,-38.28397212543554,percentage points,V4 minus short-history baseline
+Route progress CI lower,-43.13222079589216,percentage points,Paired 95 percent bootstrap interval
+Route progress CI upper,-33.623693379790936,percentage points,Paired 95 percent bootstrap interval
+V5 predictive improvement over V4,1.4791933748865005,percentage points,Independent prediction evaluation
+Offline recovery replays,2240,replays,V5 development only
+New recovery configurations,9,configurations,V5 development only
+Feasible recovery configurations,0,configurations,All predefined constraints

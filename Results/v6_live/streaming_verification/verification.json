@@ -1,0 +1,12 @@
+{
+  "episodes": 8,
+  "observable_frames": 9600,
+  "feature_max_abs_diff": 0.0,
+  "probability_max_abs_diff": 0.0,
+  "quarantine_restoration_exact": true,
+  "latency_ms_median": 1.3389095000775342,
+  "latency_ms_p95": 1.9494287000838992,
+  "latency_scope": "CPU streaming feature + HGB inference, excludes simulator, IPC and calibration",
+  "new_carla_trials": 0,
+  "independent_test_loaded": false
+}

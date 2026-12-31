@@ -1,0 +1,24 @@
+{
+  "implementation_step": 113,
+  "selected_policy": "frozen_v4",
+  "selected_parameters": {
+    "dwell_frames": 5,
+    "risk_threshold": 0.2
+  },
+  "development_gate_passed": false,
+  "feasible_candidates": 0,
+  "configuration_frozen_before_fresh_collection": true,
+  "fresh_development_confirmation_required": true,
+  "fresh_development_collection_authorized": false,
+  "fresh_development_confirmation_completed": false,
+  "v4_model_sha256": "0dbe34a766de60495a934937edf48db7552af7a88571b7918c364cc6c0900e9f",
+  "v5_model_sha256": "7e9c00c26c88ea4a630fae8949c345ab9126c3d2fa7111b96dafec8321d0cfbc",
+  "v4_calibration_sha256": "fe5d5d71086f7d08d2e4aa7bc64c4d3ad38f21a31498d2b247bedb0a5c59bdab",
+  "v5_calibration_sha256": "1d3adea2266be92fcf7a0a53b97d73be2d06bbafebc05f9b59f9ac6b9ccad3e6",
+  "selective_supervisor_sha256": "14158bb6cec91192a86bf9cc81fd92b9537b45927698ab1794af2a25cd21d4da",
+  "protocol_sha256": "324320e67ed7960455ec3d243b0023902d045fd83ff1776b0c5d4518a542a213",
+  "live_experiment_approved": false,
+  "recovery_availability_resolved": false,
+  "candidate_retuning_on_fresh_confirmation": false,
+  "deployment_approved": false
+}

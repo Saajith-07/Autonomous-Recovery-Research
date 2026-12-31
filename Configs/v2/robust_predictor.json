@@ -1,0 +1,23 @@
+{
+  "training_targets": 106019,
+  "validation_targets": 90439,
+  "training_parent_episodes": 12,
+  "validation_parent_episodes": 8,
+  "augmented_episodes": 68,
+  "training_fault_families": [
+    "variable_renewal",
+    "correlated_bursts",
+    "degradation_cycles"
+  ],
+  "untrained_validation_family": "alternating_regimes",
+  "selected_candidate": "augmented_full",
+  "include_memory": true,
+  "selection_split": "validation",
+  "selection_score": 0.206213836997086,
+  "prediction_threshold": 0.3527691212787915,
+  "model_sha256": "17b0609cf639fdf07bf5b59cf104d61fe014a76e9d0554cd492bfdd6d0416d6f",
+  "heldout_tests_loaded": false,
+  "new_independent_test_required": true,
+  "original_artifacts_unchanged": true,
+  "all_implementation_checks_passed": true
+}

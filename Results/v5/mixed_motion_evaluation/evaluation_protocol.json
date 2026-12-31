@@ -1,0 +1,17 @@
+{
+    "step": "88E",
+    "baseline": "frozen_v4",
+    "minimum_mixed_ap_gain": 0.005,
+    "historical_ap_must_not_decrease": true,
+    "worst_domain_ap_skill_must_not_decrease": true,
+    "holdout_ap_skill_must_not_decrease": true,
+    "recovery_brier_must_not_increase": true,
+    "brier_reference": "Lower of frozen V4 deployment calibration and grouped out-of-fold V4 calibration",
+    "ap_skill_definition": "(AP - prevalence)/(1 - prevalence)",
+    "calibration_folds": 4,
+    "calibration_group": "parent_episode_id",
+    "calibration_type": "sensor_specific_platt",
+    "recovery_condition": "observable healthy, previous observed fault, minimum 5 healthy frames",
+    "independent_test_used": false,
+    "selection_scope": "development_validation_only"
+}

@@ -1,0 +1,25 @@
+{
+  "implementation_step": 110,
+  "selected_policy": "frozen_v4",
+  "selected_parameters": {
+    "dwell_frames": 5,
+    "risk_threshold": 0.2
+  },
+  "development_gate_passed": false,
+  "feasible_adaptive_candidates": 0,
+  "new_adaptive_policy_selected": false,
+  "retained_frozen_v4": true,
+  "development_fallback_reduction_pp": 0.0,
+  "development_unsafe_sensor_frames": 3293,
+  "closest_candidate_diagnostic_only": "dual_c0.40_r0.12_v40.50_d8",
+  "closest_candidate_failed_constraints": 1,
+  "closest_candidate_rejection_reasons": "fallback_improvement",
+  "recovery_availability_resolved": false,
+  "independent_live_v5_eligible_for_protocol_preparation": false,
+  "independent_live_v5_experiment_approved": false,
+  "carla_pilot_required_for_any_new_policy": true,
+  "independent_live_superiority_verified": false,
+  "acceptance_constraints_relaxed": false,
+  "deployment_approved": false,
+  "real_world_safety_certified": false
+}

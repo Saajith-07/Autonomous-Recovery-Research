@@ -1,0 +1,15 @@
+{
+  "mean_ap_gain": 0.00796017879157094,
+  "ci95": [
+    0.004871932071716202,
+    0.011212472918050394
+  ],
+  "resamples": 200,
+  "unit": "parent; stratified by domain",
+  "model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "interpretation": "exploratory development, not fresh confirmation"
+}

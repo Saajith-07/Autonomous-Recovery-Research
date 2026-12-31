@@ -1,0 +1,19 @@
+{
+  "scope": "exploratory development only",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "parameters": {
+    "learning_rate": 0.08,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 80,
+    "l2_regularization": 2.0,
+    "early_stopping": false
+  },
+  "peer_shuffle": "fixed random cycle within split/corpus/fault family, different parents; 55 target-local columns unchanged, 14 peer columns replaced and 39 extra features recomputed on crossed trajectories",
+  "equal_budget": "Historical 241396 vs mixed-composition sample of 241396 drawn without replacement proportionate to episodes, seed-specific; same HGB and group weights; all mixed training models fit only train parents",
+  "script_sha256": "0b3594e344f80efe3589e6a65f892ea507ee66b803a992e7bdaac0c5891fc9ea"
+}

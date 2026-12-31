@@ -1,0 +1,32 @@
+{
+  "scope": "exploratory development only; prior development results available",
+  "selection": "per-sensor no increase in unsafe frames vs V4 for every parent and every dataset/fault family; pool constraints unchanged; combine up to 8 ranked alternatives per sensor plus baseline",
+  "cut_grid": [
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3,
+    0.35
+  ],
+  "dwell_grid": [
+    5,
+    8,
+    10,
+    15,
+    20
+  ],
+  "heads": [
+    "v4",
+    "action",
+    "both_max"
+  ],
+  "rank": "withheld frames then premature then unsafe; pooled feasible options maximize fallback reduction, then premature and withheld",
+  "safety_gate": "1pp fallback reduction; no increase in aggregate/parent/fault-domain unsafe, withheld, premature count/rate, broad-domain fallback; no loss normal availability; quarantine all observable faults",
+  "calibration": "4 parent-disjoint OOF development folds; final calibrator fit on all development eligible action targets and frozen only for independent research trials; in-sample frozen calibration replay is not independent evidence",
+  "model_sha256": "86161a6472477b167913f22dcc6ca5dabac00110a429fab04073cccc6cb5ffeb"
+}

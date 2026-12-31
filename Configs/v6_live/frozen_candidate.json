@@ -1,0 +1,26 @@
+{
+  "configuration": [
+    {
+      "head": "action",
+      "dwell": 8,
+      "threshold": 0.175
+    },
+    {
+      "head": "both_max",
+      "dwell": 5,
+      "threshold": 0.275
+    },
+    {
+      "head": "v4",
+      "dwell": 8,
+      "threshold": 0.2
+    }
+  ],
+  "development_gate_passed": true,
+  "frozen_apparent_gate_passed": true,
+  "development_only": true,
+  "deployment_approved": false,
+  "requires_independent_test": true,
+  "model_sha256": "86161a6472477b167913f22dcc6ca5dabac00110a429fab04073cccc6cb5ffeb",
+  "calibrator_sha256": "9b4525fbd65c5268c8cb16e27887558e984031607cee693171a3bdf4aa4bfbba"
+}

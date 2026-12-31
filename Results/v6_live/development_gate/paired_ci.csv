@@ -1,0 +1,11 @@
+policy,metric,difference,ci95_lower,ci95_upper,bootstrap_draws,scope
+selected_oof,normal_pp,1.885044642857146,0.6115885416666696,3.4722377232142847,5000,exploratory post-selection development
+selected_oof,fallback_pp,-1.5770089285714288,-2.916713169642858,-0.6398716517857146,5000,exploratory post-selection development
+selected_oof,unsafe_per_1000_sensor_frames,-0.15252976190476142,-0.22941468253968278,-0.07440476190476229,5000,exploratory post-selection development
+selected_oof,withheld_per_1000_sensor_frames,-13.013392857142861,-22.71958705357143,-6.134517609126988,5000,exploratory post-selection development
+selected_oof,premature_rate_pp,-0.4262642825948184,-1.2639836889044982,0.41249382892933006,5000,exploratory post-selection development
+selected_frozen_calibration,normal_pp,1.8705357142857153,0.604892113095239,3.4974702380952394,5000,exploratory post-selection development
+selected_frozen_calibration,fallback_pp,-1.618675595238095,-2.969549851190476,-0.6789155505952387,5000,exploratory post-selection development
+selected_frozen_calibration,unsafe_per_1000_sensor_frames,-0.15376984126984095,-0.22941468253968278,-0.07688492063492092,5000,exploratory post-selection development
+selected_frozen_calibration,withheld_per_1000_sensor_frames,-13.107638888888886,-22.83373635912699,-6.305741567460316,5000,exploratory post-selection development
+selected_frozen_calibration,premature_rate_pp,-0.4480714739449585,-1.3028432204995226,0.3898852047180409,5000,exploratory post-selection development

@@ -1,0 +1,37 @@
+{
+    "phase": 4,
+    "completed_development_step": 71,
+    "selected_predictor": "v4_target_cross",
+    "parent_episodes": 30,
+    "frames_per_parent": 1200,
+    "fault_families": [
+        "geometric_dropout",
+        "loglogistic_renewal",
+        "refractory_hazard_ramp",
+        "asynchronous_common_shocks"
+    ],
+    "derived_fault_episodes": 120,
+    "target_horizon_frames": 20,
+    "primary_metric": "average_precision",
+    "secondary_metrics": [
+        "ROC-AUC",
+        "F1",
+        "Brier score",
+        "Calibration error",
+        "Inference latency",
+        "Unsafe trusted sensor frames",
+        "Healthy sensor withholding",
+        "Premature restoration rate"
+    ],
+    "primary_baseline": "short_history",
+    "comparison_scope": "Compare frozen models on matched targets from fresh common telemetry trajectories",
+    "statistical_unit": "Independent parent episode",
+    "bootstrap_replicates": 5000,
+    "model_retraining_after_test": false,
+    "test_based_threshold_selection": false,
+    "failure_schedules_preassigned": true,
+    "fault_generator_code_frozen": false,
+    "route_geometry_generated": false,
+    "raw_data_collected": false,
+    "qualification": "Fresh synthetic fault processes do not constitute physical sensor failure evidence"
+}

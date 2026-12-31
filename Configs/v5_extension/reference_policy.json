@@ -1,0 +1,32 @@
+{
+    "policy_id": "dynamic_simplex_reference",
+    "display_name": "Dynamic Simplex-inspired reference reimplementation",
+    "simulations": 500,
+    "horizon": 12,
+    "exploration": 1.4142135623730951,
+    "discount": 0.9,
+    "performance_weight": 1.0,
+    "risk_weight": 1.0,
+    "switching_weight": 0.5,
+    "dwell_frames": 5,
+    "seed": 2027,
+    "transition_smoothing": 0.5,
+    "transition_model": "Joint observable sensor fault Markov model",
+    "performance_proxy": {
+        "normal": 1.0,
+        "degraded": 0.5,
+        "fallback": 0.0
+    },
+    "risk_proxy": "Probability of a trusted sensor becoming or remaining observably faulty at the next frame",
+    "planning_time_step_seconds": 0.1,
+    "planning_horizon_seconds": 1.2,
+    "reference_risk_is_collision_probability": false,
+    "original_structural_scene_horizon_reproduced": false,
+    "original_lbc_reproduced": false,
+    "original_vae_reproduced": false,
+    "exact_original_system_reproduced": false,
+    "development_transition_model_fitted": false,
+    "parameters_finalized": false,
+    "live_experiment_approved": false,
+    "real_world_safety_certified": false
+}

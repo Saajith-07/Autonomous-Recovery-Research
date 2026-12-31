@@ -1,0 +1,20 @@
+{
+  "training_targets": 418549,
+  "validation_targets": 359569,
+  "parents_train": 24,
+  "parents_validation": 16,
+  "train_validation_disjoint": true,
+  "causal_features_verified": true,
+  "independent_test_loaded": false,
+  "prior_risk_predictions_equivalent": true,
+  "baseline_replay_reproduced": true,
+  "new_live_trials": 0,
+  "feasible_recovery_candidates": 0,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "archived_models_modified": false,
+  "scope": "development only, no new independent CARLA data"
+}

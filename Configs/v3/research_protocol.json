@@ -1,0 +1,85 @@
+{
+  "development_environment": "research311",
+  "existing_models_frozen": true,
+  "final_test_sets": "Fresh independent scenarios required",
+  "new_test_seeds": "Assigned and frozen before final experiments",
+  "phase": 3,
+  "prediction": {
+    "final_test_model_selection": false,
+    "forecast_horizon_frames": 20,
+    "history_frames": 60,
+    "normalization": "Training split only",
+    "primary_metric": "average_precision",
+    "secondary_metrics": [
+      "roc_auc",
+      "f1",
+      "precision",
+      "recall",
+      "brier_score",
+      "calibration_error"
+    ],
+    "threshold_selection": "Validation only",
+    "training_seed_targets": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "previous_test_sets": "Historical benchmark evidence only",
+  "project": "History-Aware Sensor Failure Recurrence Prediction and Risk-Aware Recovery",
+  "research_claims": {
+    "novelty_verified": false,
+    "original_checkpoint_access_pending": true,
+    "original_dynamic_simplex_reproduced": false,
+    "publication_acceptance_guaranteed": false,
+    "real_world_safety_certified": false
+  },
+  "statistical_analysis": {
+    "bootstrap_replicates": 5000,
+    "bootstrap_unit": "Independent parent episode or route",
+    "limitations": [
+      "Pilot variance estimated from six routes",
+      "Effect size is a planning assumption",
+      "Route progress is bounded",
+      "Prediction AP requires separate cluster-level uncertainty assessment",
+      "Collision outcomes require separate event-rate analysis"
+    ],
+    "multiple_comparison_correction": "Holm",
+    "paired_permutation_testing": true,
+    "pilot_mean_route_progress_difference": -0.14634146341463414,
+    "pilot_paired_standard_deviation": 0.26178356809753633,
+    "pilot_route_count": 6,
+    "power_calculation_scope": "Approximate paired t-test planning for route progress only",
+    "significance_level": 0.05,
+    "target_power": 0.8
+  },
+  "vehicle_evaluation": {
+    "compared_policies_target": 3,
+    "exclude_failed_behavioral_outcomes": false,
+    "incomplete_simulator_runs": "Preserve evidence and retry according to a predefined technical-failure rule",
+    "meaningful_route_progress_difference": 0.1,
+    "minimum_independent_routes": 30,
+    "primary_metric": "paired_route_progress",
+    "recommended_independent_routes": 56,
+    "recommended_total_trials": 168,
+    "reference_policy": "short_history_predictive",
+    "required_routes_from_pilot": 56,
+    "same_injected_fault_schedule": true,
+    "same_route_per_policy": true,
+    "same_simulation_budget": true,
+    "secondary_metrics": [
+      "route_completion",
+      "collision_free_completion",
+      "collision_incidents",
+      "unsafe_trusted_sensor_frames",
+      "premature_restoration_rate",
+      "healthy_sensor_withholding",
+      "fallback_rate",
+      "normal_operation_rate",
+      "mean_latency_ms",
+      "p95_latency_ms"
+    ]
+  }
+}

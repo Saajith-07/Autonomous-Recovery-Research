@@ -1,0 +1,8 @@
+{
+    "method": "platt",
+    "coefficient": 0.5114254861466205,
+    "intercept": -0.40750735455617904,
+    "validation_threshold": 0.2320735453448358,
+    "selection_split": "grouped_validation",
+    "independent_test_required": true
+}

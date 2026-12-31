@@ -1,0 +1,11 @@
+{
+    "Results/v5/independent_prediction_statistics/verification.json": "7d3955cfb1012edfb88ddf38e22196c36bded8d1a23fbce9bab9c8940fee4535",
+    "Results/v5_extension/reference_validation/verification.json": "099d3af9de083890ad8ab20ea5cea8b0b083351ae25e0172b54097081f306bd9",
+    "Results/v5_extension/adaptive_optimization/verification.json": "32d0673c1424712927ac65c76e1898e765900ae01b8503110cf25bd4cf4ce0f4",
+    "Results/v5_extension/selective_optimization/verification.json": "9aa9046342fd52f9f2d05633fdc1498598dab6a0b8122f1c89542d46f6881d32",
+    "Results/v5_extension/reference_live_statistics/verification.json": "c37f9eb12faa055a2f39b8ab7aa28bbb8d57dba754b83b136098be8144405b86",
+    "Results/v5_extension/literature_review/closure_verification.json": "16b6a97de370e3246563e0eb574d9b3788882a20d8cc1622dafe164668ff0f53",
+    "Results/v5_extension/literature_review/reviewed_papers.csv": "17984536547ba1f95c0e3a0e5f42b80e7b54d4db676acab662769c3f7dd63a4c",
+    "Results/v5_extension/reference_live_statistics/source_hashes.json": "8fd5fd96f11bb0b5e1b481fcf9e216c1bd16dce71af1e24190c0ff5437cdef06",
+    "Results/v5_extension/literature_review/closure_source_hashes.json": "3459fb5ecd4313a8e85208358a6432e0ecfaf1342d141880900465a86e8f6f0b"
+}

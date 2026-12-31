@@ -1,0 +1,21 @@
+{
+  "policy_id": "dynamic_simplex_reference",
+  "configuration": {
+    "simulations": 500,
+    "horizon": 12,
+    "exploration": 1.4142135623730951,
+    "discount": 0.9,
+    "performance_weight": 1.0,
+    "risk_weight": 1.0,
+    "switching_weight": 0.5,
+    "dwell_frames": 5,
+    "seed": 2027
+  },
+  "transition_model_path": "Models/v5_extension/reference_transition_model.json",
+  "transition_model_sha256": "c4dbb6ee16e2a9a97a88b5c8043b5bead28cc8fe809870f46b25ccd47c04b70e",
+  "implementation_sha256": "94e71cb4b3fd8e2f3139f082f6bd4960efbedef306694aaec2eec497e57422ff",
+  "parameters_changed_after_validation": false,
+  "reference_scope": "Dynamic Simplex-inspired reference reimplementation",
+  "offline_runtime_gate_passed": true,
+  "independent_live_experiment_approved": false
+}

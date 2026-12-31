@@ -1,0 +1,9 @@
+domain,model,targets,brier_score
+historical,v4_deployment_calibrated,203992,0.14531466206305169
+historical,frozen_v4_oof,203992,0.14610591949551013
+historical,v5_mixed_only_oof,203992,0.15818444297893436
+historical,v5_combined_oof,203992,0.14468541274332541
+mixed_motion,v4_deployment_calibrated,141650,0.13496050985537156
+mixed_motion,frozen_v4_oof,141650,0.13313369193360353
+mixed_motion,v5_mixed_only_oof,141650,0.1328334701630995
+mixed_motion,v5_combined_oof,141650,0.1303509049220104

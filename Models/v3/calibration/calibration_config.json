@@ -1,0 +1,48 @@
+{
+    "survival": {
+        "method": "identity",
+        "validation_threshold": 0.2220777113531669,
+        "selection_split": "grouped_validation",
+        "independent_test_required": true
+    },
+    "gru": {
+        "method": "platt",
+        "coefficient": 0.5114254861466205,
+        "intercept": -0.40750735455617904,
+        "validation_threshold": 0.2320735453448358,
+        "selection_split": "grouped_validation",
+        "independent_test_required": true
+    },
+    "tcn": {
+        "method": "platt",
+        "coefficient": 0.6600277373664548,
+        "intercept": -0.23174215046675986,
+        "validation_threshold": 0.2907035380680562,
+        "selection_split": "grouped_validation",
+        "independent_test_required": true
+    },
+    "transformer": {
+        "method": "platt",
+        "coefficient": 0.7650626867951952,
+        "intercept": -0.2728130523200577,
+        "validation_threshold": 0.22814868248750977,
+        "selection_split": "grouped_validation",
+        "independent_test_required": true
+    },
+    "short_history": {
+        "method": "platt",
+        "coefficient": 0.7083511701608048,
+        "intercept": -0.23328062385788245,
+        "validation_threshold": 0.27703792028266855,
+        "selection_split": "grouped_validation",
+        "independent_test_required": true
+    },
+    "proposed_v1": {
+        "method": "platt",
+        "coefficient": 0.8103528645533818,
+        "intercept": -0.3848778941890011,
+        "validation_threshold": 0.3220340597063422,
+        "selection_split": "grouped_validation",
+        "independent_test_required": true
+    }
+}

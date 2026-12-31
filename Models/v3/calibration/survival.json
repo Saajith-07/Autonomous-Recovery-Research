@@ -1,0 +1,6 @@
+{
+    "method": "identity",
+    "validation_threshold": 0.2220777113531669,
+    "selection_split": "grouped_validation",
+    "independent_test_required": true
+}

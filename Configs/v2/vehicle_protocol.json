@@ -1,0 +1,758 @@
+{
+  "scenarios": [
+    {
+      "map": "Town01",
+      "weather": "ClearNoon",
+      "seed": 201,
+      "frames": 600,
+      "fault_family": "shared_bursts",
+      "fault_events": [
+        {
+          "sensor": "camera",
+          "start": 88,
+          "end": 93
+        },
+        {
+          "sensor": "lidar",
+          "start": 88,
+          "end": 93
+        },
+        {
+          "sensor": "radar",
+          "start": 90,
+          "end": 95
+        },
+        {
+          "sensor": "lidar",
+          "start": 164,
+          "end": 172
+        },
+        {
+          "sensor": "radar",
+          "start": 166,
+          "end": 174
+        },
+        {
+          "sensor": "camera",
+          "start": 163,
+          "end": 171
+        },
+        {
+          "sensor": "lidar",
+          "start": 232,
+          "end": 238
+        },
+        {
+          "sensor": "camera",
+          "start": 231,
+          "end": 237
+        },
+        {
+          "sensor": "camera",
+          "start": 308,
+          "end": 316
+        },
+        {
+          "sensor": "radar",
+          "start": 307,
+          "end": 315
+        },
+        {
+          "sensor": "lidar",
+          "start": 305,
+          "end": 313
+        },
+        {
+          "sensor": "radar",
+          "start": 339,
+          "end": 360
+        },
+        {
+          "sensor": "camera",
+          "start": 414,
+          "end": 424
+        },
+        {
+          "sensor": "radar",
+          "start": 412,
+          "end": 422
+        },
+        {
+          "sensor": "lidar",
+          "start": 415,
+          "end": 425
+        },
+        {
+          "sensor": "radar",
+          "start": 470,
+          "end": 489
+        },
+        {
+          "sensor": "lidar",
+          "start": 468,
+          "end": 487
+        },
+        {
+          "sensor": "camera",
+          "start": 467,
+          "end": 486
+        }
+      ]
+    },
+    {
+      "map": "Town02",
+      "weather": "WetCloudySunset",
+      "seed": 202,
+      "frames": 600,
+      "fault_family": "memoryless_dropouts",
+      "fault_events": [
+        {
+          "sensor": "camera",
+          "start": 102,
+          "end": 109
+        },
+        {
+          "sensor": "camera",
+          "start": 135,
+          "end": 143
+        },
+        {
+          "sensor": "camera",
+          "start": 174,
+          "end": 184
+        },
+        {
+          "sensor": "camera",
+          "start": 190,
+          "end": 206
+        },
+        {
+          "sensor": "camera",
+          "start": 209,
+          "end": 220
+        },
+        {
+          "sensor": "camera",
+          "start": 283,
+          "end": 294
+        },
+        {
+          "sensor": "camera",
+          "start": 332,
+          "end": 345
+        },
+        {
+          "sensor": "camera",
+          "start": 369,
+          "end": 374
+        },
+        {
+          "sensor": "camera",
+          "start": 441,
+          "end": 458
+        },
+        {
+          "sensor": "camera",
+          "start": 495,
+          "end": 507
+        },
+        {
+          "sensor": "camera",
+          "start": 517,
+          "end": 522
+        },
+        {
+          "sensor": "camera",
+          "start": 540,
+          "end": 554
+        },
+        {
+          "sensor": "lidar",
+          "start": 67,
+          "end": 83
+        },
+        {
+          "sensor": "lidar",
+          "start": 96,
+          "end": 102
+        },
+        {
+          "sensor": "lidar",
+          "start": 181,
+          "end": 188
+        },
+        {
+          "sensor": "lidar",
+          "start": 200,
+          "end": 214
+        },
+        {
+          "sensor": "lidar",
+          "start": 463,
+          "end": 469
+        },
+        {
+          "sensor": "lidar",
+          "start": 502,
+          "end": 519
+        },
+        {
+          "sensor": "radar",
+          "start": 99,
+          "end": 116
+        },
+        {
+          "sensor": "radar",
+          "start": 228,
+          "end": 242
+        },
+        {
+          "sensor": "radar",
+          "start": 257,
+          "end": 275
+        },
+        {
+          "sensor": "radar",
+          "start": 276,
+          "end": 293
+        },
+        {
+          "sensor": "radar",
+          "start": 379,
+          "end": 390
+        },
+        {
+          "sensor": "radar",
+          "start": 504,
+          "end": 520
+        }
+      ]
+    },
+    {
+      "map": "Town03",
+      "weather": "HardRainNoon",
+      "seed": 203,
+      "frames": 600,
+      "fault_family": "shared_bursts",
+      "fault_events": [
+        {
+          "sensor": "radar",
+          "start": 90,
+          "end": 112
+        },
+        {
+          "sensor": "camera",
+          "start": 90,
+          "end": 112
+        },
+        {
+          "sensor": "radar",
+          "start": 133,
+          "end": 148
+        },
+        {
+          "sensor": "lidar",
+          "start": 133,
+          "end": 148
+        },
+        {
+          "sensor": "camera",
+          "start": 134,
+          "end": 149
+        },
+        {
+          "sensor": "lidar",
+          "start": 228,
+          "end": 242
+        },
+        {
+          "sensor": "lidar",
+          "start": 274,
+          "end": 296
+        },
+        {
+          "sensor": "lidar",
+          "start": 317,
+          "end": 328
+        },
+        {
+          "sensor": "camera",
+          "start": 407,
+          "end": 422
+        },
+        {
+          "sensor": "lidar",
+          "start": 405,
+          "end": 420
+        },
+        {
+          "sensor": "radar",
+          "start": 405,
+          "end": 420
+        },
+        {
+          "sensor": "lidar",
+          "start": 453,
+          "end": 465
+        },
+        {
+          "sensor": "camera",
+          "start": 455,
+          "end": 467
+        },
+        {
+          "sensor": "radar",
+          "start": 455,
+          "end": 467
+        },
+        {
+          "sensor": "camera",
+          "start": 476,
+          "end": 490
+        }
+      ]
+    },
+    {
+      "map": "Town04",
+      "weather": "ClearSunset",
+      "seed": 204,
+      "frames": 600,
+      "fault_family": "memoryless_dropouts",
+      "fault_events": [
+        {
+          "sensor": "camera",
+          "start": 150,
+          "end": 166
+        },
+        {
+          "sensor": "camera",
+          "start": 168,
+          "end": 179
+        },
+        {
+          "sensor": "camera",
+          "start": 192,
+          "end": 201
+        },
+        {
+          "sensor": "camera",
+          "start": 221,
+          "end": 237
+        },
+        {
+          "sensor": "camera",
+          "start": 245,
+          "end": 256
+        },
+        {
+          "sensor": "camera",
+          "start": 271,
+          "end": 279
+        },
+        {
+          "sensor": "camera",
+          "start": 331,
+          "end": 339
+        },
+        {
+          "sensor": "camera",
+          "start": 400,
+          "end": 413
+        },
+        {
+          "sensor": "camera",
+          "start": 441,
+          "end": 457
+        },
+        {
+          "sensor": "camera",
+          "start": 484,
+          "end": 496
+        },
+        {
+          "sensor": "camera",
+          "start": 525,
+          "end": 536
+        },
+        {
+          "sensor": "camera",
+          "start": 568,
+          "end": 578
+        },
+        {
+          "sensor": "lidar",
+          "start": 83,
+          "end": 96
+        },
+        {
+          "sensor": "lidar",
+          "start": 181,
+          "end": 195
+        },
+        {
+          "sensor": "lidar",
+          "start": 228,
+          "end": 245
+        },
+        {
+          "sensor": "lidar",
+          "start": 317,
+          "end": 328
+        },
+        {
+          "sensor": "lidar",
+          "start": 332,
+          "end": 350
+        },
+        {
+          "sensor": "lidar",
+          "start": 407,
+          "end": 417
+        },
+        {
+          "sensor": "lidar",
+          "start": 491,
+          "end": 500
+        },
+        {
+          "sensor": "radar",
+          "start": 67,
+          "end": 77
+        },
+        {
+          "sensor": "radar",
+          "start": 146,
+          "end": 154
+        },
+        {
+          "sensor": "radar",
+          "start": 162,
+          "end": 171
+        },
+        {
+          "sensor": "radar",
+          "start": 240,
+          "end": 257
+        },
+        {
+          "sensor": "radar",
+          "start": 315,
+          "end": 328
+        },
+        {
+          "sensor": "radar",
+          "start": 331,
+          "end": 339
+        },
+        {
+          "sensor": "radar",
+          "start": 536,
+          "end": 542
+        },
+        {
+          "sensor": "radar",
+          "start": 548,
+          "end": 563
+        }
+      ]
+    },
+    {
+      "map": "Town05",
+      "weather": "HardRainSunset",
+      "seed": 205,
+      "frames": 600,
+      "fault_family": "shared_bursts",
+      "fault_events": [
+        {
+          "sensor": "lidar",
+          "start": 81,
+          "end": 95
+        },
+        {
+          "sensor": "camera",
+          "start": 79,
+          "end": 93
+        },
+        {
+          "sensor": "lidar",
+          "start": 128,
+          "end": 149
+        },
+        {
+          "sensor": "radar",
+          "start": 126,
+          "end": 147
+        },
+        {
+          "sensor": "camera",
+          "start": 127,
+          "end": 148
+        },
+        {
+          "sensor": "lidar",
+          "start": 176,
+          "end": 198
+        },
+        {
+          "sensor": "camera",
+          "start": 176,
+          "end": 198
+        },
+        {
+          "sensor": "radar",
+          "start": 178,
+          "end": 200
+        },
+        {
+          "sensor": "camera",
+          "start": 240,
+          "end": 258
+        },
+        {
+          "sensor": "lidar",
+          "start": 237,
+          "end": 255
+        },
+        {
+          "sensor": "lidar",
+          "start": 272,
+          "end": 281
+        },
+        {
+          "sensor": "radar",
+          "start": 271,
+          "end": 280
+        },
+        {
+          "sensor": "camera",
+          "start": 272,
+          "end": 281
+        },
+        {
+          "sensor": "camera",
+          "start": 319,
+          "end": 336
+        },
+        {
+          "sensor": "lidar",
+          "start": 319,
+          "end": 336
+        },
+        {
+          "sensor": "radar",
+          "start": 318,
+          "end": 335
+        },
+        {
+          "sensor": "radar",
+          "start": 364,
+          "end": 385
+        },
+        {
+          "sensor": "lidar",
+          "start": 362,
+          "end": 383
+        },
+        {
+          "sensor": "lidar",
+          "start": 393,
+          "end": 411
+        },
+        {
+          "sensor": "radar",
+          "start": 455,
+          "end": 463
+        },
+        {
+          "sensor": "lidar",
+          "start": 454,
+          "end": 462
+        },
+        {
+          "sensor": "camera",
+          "start": 454,
+          "end": 462
+        },
+        {
+          "sensor": "lidar",
+          "start": 480,
+          "end": 490
+        },
+        {
+          "sensor": "camera",
+          "start": 478,
+          "end": 488
+        },
+        {
+          "sensor": "lidar",
+          "start": 503,
+          "end": 525
+        },
+        {
+          "sensor": "camera",
+          "start": 503,
+          "end": 525
+        },
+        {
+          "sensor": "radar",
+          "start": 500,
+          "end": 522
+        }
+      ]
+    },
+    {
+      "map": "Town03",
+      "weather": "CloudyNoon",
+      "seed": 206,
+      "frames": 600,
+      "fault_family": "memoryless_dropouts",
+      "fault_events": [
+        {
+          "sensor": "camera",
+          "start": 96,
+          "end": 109
+        },
+        {
+          "sensor": "camera",
+          "start": 165,
+          "end": 169
+        },
+        {
+          "sensor": "camera",
+          "start": 208,
+          "end": 223
+        },
+        {
+          "sensor": "camera",
+          "start": 368,
+          "end": 373
+        },
+        {
+          "sensor": "camera",
+          "start": 383,
+          "end": 399
+        },
+        {
+          "sensor": "camera",
+          "start": 446,
+          "end": 455
+        },
+        {
+          "sensor": "camera",
+          "start": 530,
+          "end": 535
+        },
+        {
+          "sensor": "camera",
+          "start": 541,
+          "end": 549
+        },
+        {
+          "sensor": "lidar",
+          "start": 64,
+          "end": 77
+        },
+        {
+          "sensor": "lidar",
+          "start": 125,
+          "end": 136
+        },
+        {
+          "sensor": "lidar",
+          "start": 158,
+          "end": 175
+        },
+        {
+          "sensor": "lidar",
+          "start": 229,
+          "end": 235
+        },
+        {
+          "sensor": "lidar",
+          "start": 282,
+          "end": 296
+        },
+        {
+          "sensor": "lidar",
+          "start": 372,
+          "end": 388
+        },
+        {
+          "sensor": "lidar",
+          "start": 408,
+          "end": 425
+        },
+        {
+          "sensor": "lidar",
+          "start": 493,
+          "end": 510
+        },
+        {
+          "sensor": "lidar",
+          "start": 578,
+          "end": 589
+        },
+        {
+          "sensor": "radar",
+          "start": 177,
+          "end": 185
+        },
+        {
+          "sensor": "radar",
+          "start": 210,
+          "end": 224
+        },
+        {
+          "sensor": "radar",
+          "start": 267,
+          "end": 276
+        },
+        {
+          "sensor": "radar",
+          "start": 417,
+          "end": 428
+        },
+        {
+          "sensor": "radar",
+          "start": 535,
+          "end": 545
+        },
+        {
+          "sensor": "radar",
+          "start": 572,
+          "end": 586
+        }
+      ]
+    }
+  ],
+  "policies": [
+    "short_history_predictive",
+    "proposed_risk_aware",
+    "v2_conservative"
+  ],
+  "route_waypoints": 41,
+  "waypoint_spacing_m": 2.0,
+  "goal_tolerance_m": 3.0,
+  "v2_conservative_is_exploratory": true,
+  "prediction_evaluation_reference": "short_history_predictive",
+  "primary_vehicle_metrics": [
+    "collision_free_completion",
+    "collision_incident",
+    "route_progress"
+  ],
+  "bootstrap_unit": "route_scenario",
+  "artifact_hashes": {
+    "Scripts/run_paired_episode.py": "2d40b352d73972db149644a6e63007e354c735ffb1c281aecb6411e927ef092c",
+    "Scripts/paired_recovery_worker.py": "aa4aadf75281b64bd4cb01bf4c209fbfbf421ff6de68c2a5211ebd96b146d8c6",
+    "Scripts/v2/vehicle_episode.py": "09cecfea95896d3740bb59b3a07c15c11fa586a65bdbd96c6f12ca12e375ad33",
+    "Scripts/v2/vehicle_recovery_worker.py": "01999dea0a91202b7fe666cb5ca24599f71e848a276bbd22a0395286bf7089f6",
+    "Scripts/recurrence_memory.py": "762675df6d19364fd19396e1356dec875a8fdb855c04f72a02665adc725727e5",
+    "Scripts/recovery_supervisor.py": "22a39895b447de28382f184809a4a042ae1f1d456f0a0f8c2e7909447a694ddc",
+    "Configs/recovery_policy.json": "8002ac88ac01d4ef585f93369bdd06a7dc9589a5a02a49554d6b3d307f171569",
+    "Configs/v2/frozen_recovery_policy.json": "682b5019d8361ea27c6761bc1bb2e0b07610ac42d70b588a11650398177a852d",
+    "Models/v2/robust_predictor.joblib": "17b0609cf639fdf07bf5b59cf104d61fe014a76e9d0554cd492bfdd6d0416d6f",
+    "Models/proposed/history_aware_recurrence.joblib": "9306f9daebe92179fdde64cea3a5dd416c439c2f26302e4769c0f9405d1cee02",
+    "Models/baseline_prediction/gradient_boosting.joblib": "82baade1f14a5dda277883d20948d2c81d22018f4b8a79282439a4be92531839",
+    "Datasets/processed/research_dataset/training_scaler.json": "c2c9d6c403dff70702a59ad72e8cc28fc02a278013d67d06b6cc11e6cfc0efed"
+  }
+}

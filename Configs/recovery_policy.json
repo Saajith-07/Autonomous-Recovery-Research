@@ -1,0 +1,31 @@
+{
+    "selection_split": "validation",
+    "policies": {
+        "reactive": {
+            "dwell_frames": 1,
+            "risk_threshold": null
+        },
+        "fixed_05_seconds": {
+            "dwell_frames": 5,
+            "risk_threshold": null
+        },
+        "tuned_fixed_recovery": {
+            "dwell_frames": 50,
+            "risk_threshold": null
+        },
+        "short_history_predictive": {
+            "dwell_frames": 5,
+            "risk_threshold": 0.3
+        },
+        "proposed_risk_aware": {
+            "dwell_frames": 5,
+            "risk_threshold": 0.2
+        }
+    },
+    "forecast_horizon_frames": 20,
+    "cost_weights": {
+        "unsafe_trusted_sensor_frame": 5.0,
+        "premature_restoration": 20.0,
+        "healthy_withheld_sensor_frame": 0.1
+    }
+}

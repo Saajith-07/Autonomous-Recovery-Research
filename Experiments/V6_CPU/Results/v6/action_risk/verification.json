@@ -1,0 +1,12 @@
+{
+  "train_targets": 475404,
+  "validation_action_targets": 371308,
+  "train_parents": 24,
+  "validation_parents": 16,
+  "baseline_reproduced": true,
+  "no_test_loaded": true,
+  "new_live_trials": 0,
+  "feasible_new_policies": 0,
+  "deployment_approved": false,
+  "fresh_confirmation_required": true
+}

@@ -1,0 +1,52 @@
+{
+    "phase": 4,
+    "completed_previous_step": 65,
+    "primary_priority": "Predictive performance and generalization",
+    "secondary_priority": "Existing research comparison",
+    "protected_final_archive_sha256": "276a4b4decb3343089a45ea823db158248f69800f81f5b96c191529963614fbc",
+    "previous_independent_tests": "Historical benchmark evidence only",
+    "development": {
+        "grouping": "Independent parent driving episode",
+        "selection_split": "Grouped development validation",
+        "normalization": "Training data only",
+        "fault_family_holdout": true,
+        "future_observations_allowed": false,
+        "primary_metric": "Average precision",
+        "secondary_metrics": [
+            "ROC-AUC",
+            "Brier score",
+            "Log loss",
+            "Calibration error",
+            "F1",
+            "Inference latency"
+        ]
+    },
+    "model_selection": {
+        "compare_against": [
+            "Short-history gradient boosting",
+            "Proposed V1",
+            "Proposed V3",
+            "GRU",
+            "TCN",
+            "Transformer",
+            "Survival baseline"
+        ],
+        "select_using_previous_test_scores": false,
+        "retain_negative_results": true,
+        "report_fault_family_performance": true
+    },
+    "final_evaluation": {
+        "fresh_independent_parent_episodes_required": true,
+        "frozen_models_before_evaluation": true,
+        "matched_prediction_targets": true,
+        "bootstrap_unit": "Independent parent episode",
+        "bootstrap_replicates": 5000,
+        "compare_with_positive_prevalence": true,
+        "report_paired_confidence_intervals": true
+    },
+    "research_claims": {
+        "improvement_guaranteed": false,
+        "exact_dynamic_simplex_reproduction_required_for_direct_claim": true,
+        "real_world_safety_certified": false
+    }
+}

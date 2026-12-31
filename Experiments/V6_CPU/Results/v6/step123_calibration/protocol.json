@@ -1,0 +1,19 @@
+{
+  "scope": "development validation only",
+  "selected_after_independent_test_history": true,
+  "rows": 359569,
+  "parents": 16,
+  "folds": 4,
+  "fit_population": "recovery eligible only",
+  "grouping": "existing parent-disjoint folds; equal domain and parent weights",
+  "comparisons": [
+    "global_platt",
+    "sensor_platt",
+    "global_isotonic",
+    "sensor_isotonic"
+  ],
+  "brier_gate": "recovery Brier lower than both raw V5 and archived Platt V5 pooled; no increase over either in either broad domain",
+  "ap_gate": "all-target AP no more than 0.001 below raw V5; exploratory tolerance fixed in this script",
+  "note": "Do not promote or deploy this candidate without fresh parent-disjoint confirmation.",
+  "input_sha256": "aa103a714a323c83d7f3ed003636c43a8d2a1f817dd28ef28d2ba49c12c4e817"
+}

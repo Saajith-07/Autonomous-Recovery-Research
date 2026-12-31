@@ -1,0 +1,62 @@
+{
+    "reference_policy_id": "dynamic_simplex_reference",
+    "display_name": "Dynamic Simplex-inspired reference reimplementation",
+    "paper_doi": "10.1145/3576841.3585934",
+    "original_repository_commit": "cd94fa4aa2cdfe4bf7fa1d67924e4291c4bf4cfb",
+    "original_paper_sha256": "469886abb0f81d0dc51be85102c4c88b3dfe9f0e2bab5a42a3dab47842705c08",
+    "implementation_scope": "Lightweight controlled-comparison policy in the existing experimental vehicle platform",
+    "original_lbc_reproduced": false,
+    "original_vae_icad_reproduced": false,
+    "original_collision_surrogate_reproduced": false,
+    "continuous_time_smdp_exactly_reproduced": false,
+    "reference_is_exact_original_system": false,
+    "mcts_required": true,
+    "uct_tree_policy_required": true,
+    "tree_expansion_required": true,
+    "multi_step_rollouts_required": true,
+    "tree_value_backup_required": true,
+    "original_reported_parameters": {
+        "simulations_per_decision": 500,
+        "uct_exploration": 1.4142135623730951,
+        "discount_factor": 0.9,
+        "performance_weight": 1.0,
+        "risk_weight": 1.0,
+        "switching_weight": 0.5,
+        "planning_horizon": "next three structural scenes"
+    },
+    "reference_parameters_finalized": false,
+    "development_only_parameter_selection": true,
+    "common_experimental_interface": {
+        "share_vehicle_platform": true,
+        "share_sensor_monitoring_inputs": true,
+        "share_fault_schedules_in_final_experiments": true,
+        "avoid_oracle_fault_information_in_decisions": true,
+        "avoid_future_actual_observation_access": true,
+        "avoid_use_of_final_test_observations_for_fitting": true
+    },
+    "fidelity_limitations": [
+        "Original trained LBC controller unavailable",
+        "Original trained VAE checkpoint unavailable",
+        "Original surrogate-model training experiment not reproduced",
+        "Fault risk surrogate is not a certified collision probability",
+        "Discrete or simplified event-time planning differs from original SMDP",
+        "Shared vehicle-control modes substitute for original independent controllers"
+    ],
+    "mandatory_validation": [
+        "UCT exploration and exploitation",
+        "Tree expansion and value propagation",
+        "Stochastic transition normalization",
+        "Immediate observable-fault quarantine",
+        "Missing or unavailable observation handling",
+        "Reverse restoration eligibility",
+        "Switching-cost behavior",
+        "Deterministic seed reproducibility",
+        "Multi-step planning behavior",
+        "Fair shared vehicle-interface comparison",
+        "Runtime profiling and sensitivity analysis"
+    ],
+    "reference_policy_implemented": false,
+    "reference_policy_validated": false,
+    "reference_policy_live_approved": false,
+    "real_world_safety_certified": false
+}

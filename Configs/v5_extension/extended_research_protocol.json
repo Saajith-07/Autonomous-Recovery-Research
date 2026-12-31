@@ -1,0 +1,118 @@
+{
+    "project_title": "A Multi-Sensor Failure Prediction and Risk-Aware Recovery Framework for Autonomous Vehicles",
+    "extension_name": "V5 Advanced Research Extension",
+    "implementation_start_step": 103,
+    "planned_final_step": 118,
+    "planned_additional_steps": 16,
+    "selected_reproduction_option": 3,
+    "external_author_dependency_required": false,
+    "original_checkpoint_reconstruction_claimed": false,
+    "original_repository_modified": false,
+    "parent_archive_sha256": "20ef142903ad4874c947f4ea574229b76cead56f4554edc512862521a74f32af",
+    "objectives": [
+        "Develop independently implemented Dynamic Simplex-inspired reference policy",
+        "Improve recovery availability under predefined safety constraints",
+        "Evaluate optimized V5 recovery in fresh independent live CARLA scenarios",
+        "Complete broader literature and research novelty assessment",
+        "Prepare conference-specific manuscript and obtain human author approval"
+    ],
+    "reference_implementation": {
+        "label": "Dynamic Simplex reference reimplementation",
+        "exact_original_reproduction_claimed": false,
+        "original_performance_controller_checkpoint": "unavailable",
+        "original_vae_checkpoint": "unavailable",
+        "required_design_elements": [
+            "Performance and conservative control modes",
+            "Forward safety switching",
+            "Non-myopic reverse switching",
+            "Stochastic future fault modelling",
+            "Safety-performance reward tradeoff",
+            "Explicit switching costs",
+            "Documented differences from original architecture"
+        ],
+        "implementation_fidelity_audit_required": true,
+        "component_validation_required": true,
+        "direct_original_superiority_claim_allowed": false
+    },
+    "data_governance": {
+        "optimization_scope": "development data only",
+        "existing_training_data_allowed": true,
+        "existing_validation_data_allowed": "Only previously designated development data",
+        "previous_independent_test_observations_for_training": false,
+        "previous_independent_test_observations_for_calibration": false,
+        "previous_independent_test_observations_for_policy_selection": false,
+        "previous_aggregate_results_for_problem_motivation": true,
+        "new_independent_scenario_seeds_required": true,
+        "new_independent_fault_schedules_required": true,
+        "final_test_model_adjustments_allowed": false,
+        "final_test_policy_adjustments_allowed": false,
+        "freeze_selected_policy_before_final_testing": true
+    },
+    "development_acceptance": {
+        "reference_policy": "frozen_v4",
+        "predictor": "frozen_v5_combined",
+        "primary_availability_metric": "fallback_rate",
+        "minimum_absolute_fallback_reduction_pp": 1.0,
+        "normal_rate_must_not_decrease": true,
+        "healthy_sensor_withholding_must_not_increase": true,
+        "aggregate_unsafe_sensor_frames_must_not_increase": true,
+        "per_parent_unsafe_sensor_frames_must_not_increase": true,
+        "per_fault_domain_unsafe_sensor_frames_must_not_increase": true,
+        "premature_restoration_rate_must_not_increase": true,
+        "premature_restoration_counts_must_not_increase": true,
+        "observable_active_faults_must_remain_quarantined": true,
+        "oracle_fault_labels_used_only_for_offline_evaluation": true,
+        "all_constraints_must_pass": true,
+        "if_no_feasible_candidate": "Retain frozen recovery policy and report negative result"
+    },
+    "independent_live_evaluation": {
+        "primary_comparator": "short_history_predictive",
+        "secondary_comparators": [
+            "frozen_v4",
+            "validated_dynamic_simplex_reference"
+        ],
+        "primary_outcome": "route_progress",
+        "primary_superiority_rule": "Lower bound of paired 95 percent confidence interval for optimized V5 minus short-history route progress must exceed zero",
+        "observed_safety_acceptance": {
+            "collision_incident_count": 0,
+            "observably_faulty_sensors_trusted": 0,
+            "report_exposure_and_route_progress": true,
+            "absence_of_collisions_is_not_safety_certification": true
+        },
+        "matched_scenarios_required": true,
+        "matched_fault_schedules_required": true,
+        "balanced_policy_order_required": true,
+        "geometry_dependence_audit_required": true,
+        "pilot_excluded_from_final_inference": true,
+        "independent_experimental_unit": "scenario or unique geometry cluster",
+        "sample_size_planning_required": true,
+        "minimum_bootstrap_replicates": 5000,
+        "multiplicity_plan_required": true,
+        "detailed_protocol_frozen_before_final_trials": true,
+        "superiority_not_guaranteed": true
+    },
+    "literature_assessment": {
+        "existing_priority_papers": 20,
+        "existing_full_text_reviews": 5,
+        "remaining_priority_papers": 15,
+        "remaining_full_text_acquisition_required": true,
+        "citation_chaining_required": true,
+        "updated_literature_search_required": true,
+        "systematic_claim_comparison_required": true,
+        "absolute_worldwide_novelty_guaranteed": false
+    },
+    "publication_requirements": {
+        "target_conference_selection_required": true,
+        "official_conference_template_required": true,
+        "author_confirmation_required": true,
+        "supervisor_approval_required": true,
+        "peer_review_acceptance_guaranteed": false,
+        "disclose_reproduction_limitations": true,
+        "report_negative_experimental_results": true
+    },
+    "deployment": {
+        "real_world_deployment_approved": false,
+        "real_world_safety_certified": false,
+        "simulation_and_research_only": true
+    }
+}

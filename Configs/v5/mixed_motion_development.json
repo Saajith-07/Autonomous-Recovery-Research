@@ -1,0 +1,160 @@
+{
+    "phase": "development_only",
+    "independent_test": false,
+    "control_frames_per_parent": 1200,
+    "motion_cycle_frames": 300,
+    "moving_command_frames_per_cycle": 180,
+    "stop_command_frames_per_cycle": 120,
+    "minimum_actual_stationary_frames": 200,
+    "minimum_actual_moving_frames": 200,
+    "training_parents": 12,
+    "validation_parents": 8,
+    "synthetic_fault_injection_during_collection": false,
+    "scenarios": [
+        {
+            "episode_id": "v5dev_Town01_601",
+            "seed": 601,
+            "map": "Town01",
+            "weather": "ClearNoon",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town02_602",
+            "seed": 602,
+            "map": "Town02",
+            "weather": "ClearSunset",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town03_603",
+            "seed": 603,
+            "map": "Town03",
+            "weather": "CloudyNoon",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town04_604",
+            "seed": 604,
+            "map": "Town04",
+            "weather": "CloudySunset",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town05_605",
+            "seed": 605,
+            "map": "Town05",
+            "weather": "WetNoon",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town01_606",
+            "seed": 606,
+            "map": "Town01",
+            "weather": "WetSunset",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town02_607",
+            "seed": 607,
+            "map": "Town02",
+            "weather": "ClearNoon",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town03_608",
+            "seed": 608,
+            "map": "Town03",
+            "weather": "ClearSunset",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town04_609",
+            "seed": 609,
+            "map": "Town04",
+            "weather": "CloudyNoon",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town05_610",
+            "seed": 610,
+            "map": "Town05",
+            "weather": "CloudySunset",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town01_611",
+            "seed": 611,
+            "map": "Town01",
+            "weather": "WetNoon",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town02_612",
+            "seed": 612,
+            "map": "Town02",
+            "weather": "WetSunset",
+            "split": "train"
+        },
+        {
+            "episode_id": "v5dev_Town03_613",
+            "seed": 613,
+            "map": "Town03",
+            "weather": "ClearNoon",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town04_614",
+            "seed": 614,
+            "map": "Town04",
+            "weather": "ClearSunset",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town05_615",
+            "seed": 615,
+            "map": "Town05",
+            "weather": "CloudyNoon",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town01_616",
+            "seed": 616,
+            "map": "Town01",
+            "weather": "CloudySunset",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town02_617",
+            "seed": 617,
+            "map": "Town02",
+            "weather": "WetNoon",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town03_618",
+            "seed": 618,
+            "map": "Town03",
+            "weather": "WetSunset",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town04_619",
+            "seed": 619,
+            "map": "Town04",
+            "weather": "ClearNoon",
+            "split": "validation"
+        },
+        {
+            "episode_id": "v5dev_Town05_620",
+            "seed": 620,
+            "map": "Town05",
+            "weather": "ClearSunset",
+            "split": "validation"
+        }
+    ],
+    "source_hashes": {
+        "Scripts/v4/collect_independent_episode.py": "3917e0299fbd00a296d40c3937b5e8c5b127977905de4bdb492b4a9175787030",
+        "Scripts/v5/collect_mixed_motion.py": "595dfa17c9af16931317376f9de5732c85570819b69c8d9c66d395de71414097",
+        "Scripts/v5/run_mixed_motion_collection.py": "214f868d0ddedd96e5bef4686d91e0ff4efd2a824759dea9bdb5ce2032e09876"
+    }
+}

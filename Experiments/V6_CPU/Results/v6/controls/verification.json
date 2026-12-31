@@ -1,0 +1,14 @@
+{
+  "development_only": true,
+  "train_validation_parent_overlap": 0,
+  "shuffle_target_local_identical": true,
+  "shuffle_same_split_corpus_scenario": true,
+  "shuffle_different_parent": true,
+  "equal_budget": 241396,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "new_live_trials": 0
+}

@@ -1,0 +1,11 @@
+model,device,scope,samples,elapsed_ms,amortized_ms_per_target
+gru,cuda,five_seed_ensemble_batch,272728,72512.7538300112,0.26587938836500546
+legacy_full_features,cpu,shared_feature_extraction,410760,37497.32677501379,0.09128767838887376
+proposed_v1,cpu,classifier_batch_only,410760,7543.992213981255,0.018365936834115432
+proposed_v2,cpu,classifier_batch_only,410760,7029.039129000012,0.017112277556237246
+proposed_v4_raw,cpu,classifier_batch_only,410760,2581.664761986758,0.006285092905800853
+short_history,cpu,classifier_batch_only,410760,5195.147435013496,0.012647646886292472
+survival,cpu,predictor_batch,272728,4124.414094971144,0.015122811354063915
+tcn,cuda,five_seed_ensemble_batch,272728,126266.60507799897,0.46297631734914996
+transformer,cuda,five_seed_ensemble_batch,272728,104029.02454899595,0.38143873950967977
+v4_target_cross_features,cpu,feature_extraction,410760,61083.84661900709,0.14870933542459608

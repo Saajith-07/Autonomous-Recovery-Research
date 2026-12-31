@@ -1,0 +1,63 @@
+{
+  "provenance": "Retrospective supplementary replay: all 30 archived V5 final parents reused, disjoint from training/validation. New synthetic schedules; no independent new vehicle telemetry, model fitting, threshold optimization or live vehicle control.",
+  "parent_count": 30,
+  "training_parents": 24,
+  "validation_parents": 16,
+  "families": [
+    "rapid_dropout",
+    "long_dropout",
+    "gradual_degradation",
+    "staggered_shared"
+  ],
+  "schedule_seed": "202612300 + 10*parent_seed + family_index",
+  "horizon_frames": 20,
+  "history_frames": 60,
+  "eligibility": "Archived labels(): previous injected fault, current >=5 healthy frames, complete 20-frame horizon and 60-frame history.",
+  "schedule_spec": {
+    "rapid_dropout": "independent sensor schedules, durations 1-3 frames, gaps 8-70",
+    "long_dropout": "independent sensor schedules, durations 30-70 frames, gaps 15-80",
+    "gradual_degradation": "independent ramps 12-25 frames up/down, plateau 6-16, gaps 25-100, severity 0.1 to 1, active >=0.5",
+    "staggered_shared": "shared disturbances with shuffled sensor order, delays 0,16-25,26-35; durations 30-60, gaps 25-90, random dropout/degradation"
+  },
+  "initial_event_frame": "65-100",
+  "primary_prediction": "mean of seed-matched AP gains enhanced108 vs baseline69; 1000 paired parent bootstrap draws; fixed models, not training variance",
+  "secondary_prediction": "V5 vs V4 pooled AP and per-family results; report all seeds and metrics",
+  "replay": "exact event-based quarantine emulation checked against archived online supervisors on first parent in all four regimes; frozen original thresholds; premature if active or next-20-frame onset, also report onset-only",
+  "bootstrap_seed": 20261231,
+  "bootstrap_draws": 1000,
+  "sensitivity": "exclude prior collision-limited parent v5final_Town02_702; no selective exclusions from main results",
+  "script_sha256": "09f95de9a316f4806048672eb8fb2cab601a3247f13ac089850af65bc6e00090",
+  "model_sha256": {
+    "short": "82baade1f14a5dda277883d20948d2c81d22018f4b8a79282439a4be92531839",
+    "v4": "0dbe34a766de60495a934937edf48db7552af7a88571b7918c364cc6c0900e9f",
+    "v5": "7e9c00c26c88ea4a630fae8949c345ab9126c3d2fa7111b96dafec8321d0cfbc",
+    "action": "86161a6472477b167913f22dcc6ca5dabac00110a429fab04073cccc6cb5ffeb",
+    "baseline69_42": "a5ad8f205bffcbed15a865a32b97ba9c2d4bcd5f7ac8023de556c418dc395284",
+    "enhanced108_42": "73749444ebba3b64331da13b5033d5695123c480e19bb5631ff9603d3ed3fb73",
+    "baseline69_43": "1d1b1db31af2d074e01d5b6f7ee61a8e2c967ef71c91e61aa6d8fee42f5399ed",
+    "enhanced108_43": "61c180eae70ca8541557ed9dc9c4810909503b1f6e9292e730d8a432ac34b5a8",
+    "baseline69_44": "31c1fa1a8ff6562379fc6cd2277be8df6afd2c05c7c02dd24173b25e6225ac80",
+    "enhanced108_44": "a82ab62220af9bd1c34b3a73d6dd137281937b5c3a27872813568a70b58d5df3"
+  },
+  "source_sha256": {
+    "Datasets/processed/research_dataset/dataset_manifest.csv": "260dda3e6151294930ddec5d744432df5f30f978346d7c01adfe8463a80a69c5",
+    "Datasets/processed/v2_augmentation/augmentation_manifest.csv": "25c1e6ed8e776439ad0d3bba7b900acc89cd6158c667c9ca4158282ae87b3171",
+    "Datasets/processed/v4/diverse_faults/dataset_manifest.csv": "40784827866db4af3f8c320d76dff434219f2959dd6a8f193be2c66cc967a503",
+    "Datasets/processed/v5/mixed_motion_faults/dataset_manifest.csv": "c23a27de1e957120b4a27f7b9d8bd07c50cf1d13836fb6c923e7d72c5b3ca4fc",
+    "Scripts/v4/generate_diverse_faults.py": "017411f5a03a9c3ca25169c7cffe9556e8beaacb3964b718b99f27914014d175",
+    "Scripts/v5/generate_mixed_motion_dataset.py": "2cc55e6e4ee2692b3f67fa30361b69c7e1948626f3995abab5ffebaf1807e30e",
+    "Scripts/v5/vehicle_recovery_worker.py": "a44f832d6c941b7ab998c28170a287409fd2618ced83c108afb638b3028e714c",
+    "Scripts/v4/recurrence_hazard_features.py": "9b29bf9df62656baebd562d0a3be275ff8e930459c77708d5e5a90c836731a8c",
+    "Scripts/v6_live/run_v6_development.py": "b707849a9310414819224a3e18d26b2cd75042d20117c5bb6eb028f3c6ac1278",
+    "Scripts/v6_live/streaming108.py": "f3c5dd2c2e8de87e921d5429cfe14e21a1ffa2b9301c7cfeb6cbfe3a6dc995a5",
+    "Scripts/recovery_supervisor.py": "22a39895b447de28382f184809a4a042ae1f1d456f0a0f8c2e7909447a694ddc",
+    "Configs/v4/frozen_recovery_policy.json": "a92d2e10d8db90ea2773c58c32d9a3328f13534395619c7c661a66eeb56e8852",
+    "Configs/v6_live/frozen_candidate.json": "e643db546e1abcb0cc8a8e0b575875ff80781cdae21a262ec540fbb9b9a56713",
+    "Configs/v6_live/deployment_calibration.json": "9b4525fbd65c5268c8cb16e27887558e984031607cee693171a3bdf4aa4bfbba",
+    "Configs/recovery_policy.json": "8002ac88ac01d4ef585f93369bdd06a7dc9589a5a02a49554d6b3d307f171569",
+    "Models/v4/calibration.json": "fe5d5d71086f7d08d2e4aa7bc64c4d3ad38f21a31498d2b247bedb0a5c59bdab",
+    "Models/v5/mixed_motion_calibration/v5_combined.json": "1d3adea2266be92fcf7a0a53b97d73be2d06bbafebc05f9b59f9ac6b9ccad3e6",
+    "Datasets/processed/research_dataset/training_scaler.json": "c2c9d6c403dff70702a59ad72e8cc28fc02a278013d67d06b6cc11e6cfc0efed"
+  },
+  "sklearn_version": "1.8.0"
+}

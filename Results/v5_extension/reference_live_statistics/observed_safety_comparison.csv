@@ -1,0 +1,4 @@
+policy,trials,collision_incidents,unsafe_injected_frames,observable_faulty_sensors_trusted
+dynamic_simplex_reference,56,1,0,0
+proposed_v4,56,0,0,0
+short_history_predictive,56,1,0,0

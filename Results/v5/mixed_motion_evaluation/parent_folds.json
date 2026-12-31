@@ -1,0 +1,18 @@
+{
+    "validation_Town01_ClearNoon_45": 0,
+    "validation_Town01_CloudyNoon_46": 1,
+    "validation_Town01_HardRainNoon_46": 2,
+    "validation_Town01_WetNoon_45": 3,
+    "validation_Town03_ClearNoon_46": 0,
+    "validation_Town03_CloudyNoon_45": 1,
+    "validation_Town03_HardRainNoon_45": 2,
+    "validation_Town03_WetNoon_46": 3,
+    "v5dev_Town01_616": 0,
+    "v5dev_Town02_617": 1,
+    "v5dev_Town03_613": 2,
+    "v5dev_Town03_618": 3,
+    "v5dev_Town04_614": 0,
+    "v5dev_Town04_619": 1,
+    "v5dev_Town05_615": 2,
+    "v5dev_Town05_620": 3
+}

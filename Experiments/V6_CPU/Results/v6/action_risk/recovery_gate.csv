@@ -1,0 +1,12 @@
+policy,passed,feasible,fallback,aggregate,parent,fault_domain,withheld,premature,premature_rate,normal,broad_domain_fallback,observable_quarantine
+rescue_0.2_m0.05,5,False,True,False,False,False,True,False,False,True,True,True
+rescue_0.2_m0.1,5,False,True,False,False,False,True,False,False,True,True,True
+v4_0.1,6,False,False,True,True,True,False,True,True,False,False,True
+v4_0.15,6,False,False,True,True,True,False,True,True,False,False,True
+v4_0.25,5,False,True,False,False,False,True,False,False,True,True,True
+v4_0.3,5,False,True,False,False,False,True,False,False,True,True,True
+v6_only_0.15_m0.0,6,False,False,True,True,True,False,True,True,False,False,True
+v6_only_0.1_m0.0,6,False,False,True,True,True,False,True,True,False,False,True
+v6_only_0.25_m0.0,5,False,True,False,False,False,True,False,False,True,True,True
+v6_only_0.2_m0.0,8,False,True,True,False,False,True,True,True,True,True,True
+v6_only_0.3_m0.0,5,False,True,False,False,False,True,False,False,True,True,True

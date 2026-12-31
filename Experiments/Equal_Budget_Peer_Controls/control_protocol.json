@@ -1,0 +1,27 @@
+{
+  "status": "post-hoc sensitivity on previously evaluated V5 test trajectories; not a new confirmatory test",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "equal_budget": 241396,
+  "equal_domain_targets": 120698,
+  "parameters": {
+    "learning_rate": 0.08,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 80,
+    "l2_regularization": 2.0,
+    "early_stopping": false
+  },
+  "weighting": "equal domain/corpus/family/parent mass",
+  "peer_control": "joint 14-vector permutation within corpus/family/sensor strata separately in train and test; negative control only",
+  "sources": {
+    "Datasets/processed/research_dataset/dataset_manifest.csv": "260dda3e6151294930ddec5d744432df5f30f978346d7c01adfe8463a80a69c5",
+    "Datasets/processed/v2_augmentation/augmentation_manifest.csv": "25c1e6ed8e776439ad0d3bba7b900acc89cd6158c667c9ca4158282ae87b3171",
+    "Datasets/processed/v4/diverse_faults/dataset_manifest.csv": "40784827866db4af3f8c320d76dff434219f2959dd6a8f193be2c66cc967a503",
+    "Datasets/processed/v5/mixed_motion_faults/dataset_manifest.csv": "c23a27de1e957120b4a27f7b9d8bd07c50cf1d13836fb6c923e7d72c5b3ca4fc",
+    "Datasets/processed/v5/final_independent_prediction/dataset_manifest.csv": "bf68028940ec473c893d6c47cbe757605639f89ff2ee770494c64667b3097ba5"
+  }
+}

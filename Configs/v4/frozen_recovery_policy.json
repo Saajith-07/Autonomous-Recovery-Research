@@ -1,0 +1,24 @@
+{
+    "predictor": "v4_target_cross",
+    "predictor_sha256": "0dbe34a766de60495a934937edf48db7552af7a88571b7918c364cc6c0900e9f",
+    "calibrator": "Models/v4/calibration.json",
+    "calibrator_sha256": "fe5d5d71086f7d08d2e4aa7bc64c4d3ad38f21a31498d2b247bedb0a5c59bdab",
+    "experimental_policy": "v4_fixed_0.20",
+    "configuration": {
+        "risk": "v4",
+        "type": "fixed",
+        "parameters": {
+            "dwell_frames": 5,
+            "risk_threshold": 0.2
+        }
+    },
+    "development_recovery_gate_passed": true,
+    "selection_split": "grouped_validation",
+    "independent_test_required": true,
+    "deployment_approved": false,
+    "cost_weights": [
+        5,
+        20,
+        0.1
+    ]
+}

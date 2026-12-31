@@ -1,0 +1,6 @@
+carla==0.9.10
+networkx==2.6.3
+numpy==1.21.6
+opencv-python-headless==4.8.1.78
+Pillow==9.5.0
+pygame==2.5.2

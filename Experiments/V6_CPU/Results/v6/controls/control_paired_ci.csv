@@ -1,0 +1,6 @@
+proposed,comparison,mean_ap_gain,ci95_lower,ci95_upper,parent_draws,parents,seeds,scope
+mixed69_equal,historical69_equal,0.02182436215486505,0.00819315690866475,0.033725827222059405,200,16,3,exploratory development; conditional on models and fixed donor mapping
+baseline69,mixed69_equal,-0.000474948095358918,-0.0016340336607275074,0.0007203750831286523,200,16,3,exploratory development; conditional on models and fixed donor mapping
+enhanced108,baseline69,0.007960178791570849,0.0051578855406416105,0.010836933498027692,200,16,3,exploratory development; conditional on models and fixed donor mapping
+enhanced108,target_local55,0.009010568195884472,0.006385445833256521,0.011364603969978295,200,16,3,exploratory development; conditional on models and fixed donor mapping
+enhanced108,shuffled108,0.013338163238043321,0.010171747173995686,0.016160179089990477,200,16,3,exploratory development; conditional on models and fixed donor mapping

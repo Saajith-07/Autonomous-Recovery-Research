@@ -1,0 +1,9 @@
+claim,supported,scope,evidence
+V5 predictor improves independent average precision over frozen V4,True,Evaluated synthetic telemetry fault distributions,"Gain 1.4792 pp; 95% CI [0.5559, 2.3018] pp"
+V4 has lower route progress than the Dynamic Simplex-inspired reference,True,Fresh matched CARLA experiment,"Difference -23.0836 pp; 95% CI [-25.9582, -19.8802] pp"
+V4 passes the specified observed safety gate,True,Evaluated live trials only,Observed collision and faulty-sensor trust criteria
+Recovery availability optimization is resolved,False,Not established,No feasible adaptive or selective candidate
+Independent live V5 recovery superiority,False,Not evaluated with an accepted optimized V5 policy,Development acceptance gate not passed
+Exact original Dynamic Simplex reproduction,False,Reference-inspired implementation only,Original controller and VAE checkpoints unavailable
+Global research novelty,False,Provisional assessment,6 of 20 priority papers fully reviewed
+Real-world autonomous vehicle safety certification,False,Simulation-based research,No physical vehicle or formal certification evidence

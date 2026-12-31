@@ -1,0 +1,10 @@
+limitation,status,evidence
+Predictive performance and generalization,Improved within evaluated simulation scope,Independent V5 average precision improvement
+Universal fault-family superiority,Partially addressed,Improvement in three of four families versus V4
+Recovery availability optimization,Unresolved,34 adaptive and selective candidates rejected
+Original Dynamic Simplex reproduction,Partially addressed,Reference reimplementation evaluated; exact reproduction unavailable
+Independent V4 closed-loop experiments,Completed,168 matched final reference comparison trials
+Independent live V5 recovery superiority,Unresolved,No accepted optimized recovery configuration
+Global research novelty verification,Provisional,6 of 20 priority papers reviewed
+Conference manuscript approval and formatting,Pending Step 121,Author and venue requirements pending
+Real-world safety certification,Not established,Simulation and telemetry-level synthetic faults only

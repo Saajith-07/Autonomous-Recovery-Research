@@ -1,0 +1,10 @@
+{
+    "selected_candidate": "v5_combined",
+    "development_gate_passed": true,
+    "candidate_checkpoint": "Models/v5/mixed_motion/v5_combined.joblib",
+    "candidate_sha256": "7e9c00c26c88ea4a630fae8949c345ab9126c3d2fa7111b96dafec8321d0cfbc",
+    "calibration_path": "Models/v5/mixed_motion_calibration/v5_combined.json",
+    "independent_test_used": false,
+    "recovery_optimization_required": true,
+    "deployment_approved": false
+}

@@ -1,0 +1,9 @@
+episode,frames,feature_max_abs_diff,probability_max_abs_diff,exact_quarantine_restore_parity
+validation_Town01_HardRainNoon_46__progressive_degradation,1200,0.0,0.0,True
+validation_Town03_CloudyNoon_45__intermittent_failure,1200,0.0,0.0,True
+validation_Town03_ClearNoon_46__v2_variable_renewal,1200,0.0,0.0,True
+validation_Town01_CloudyNoon_46__v2_alternating_regimes,1200,0.0,0.0,True
+validation_Town03_WetNoon_46__v4_renewal_exponential,1200,0.0,0.0,True
+validation_Town03_HardRainNoon_45__v4_renewal_exponential,1200,0.0,0.0,True
+v5dev_Town04_619__v5mix_shared_shocks,1200,0.0,0.0,True
+v5dev_Town05_620__v5mix_renewal_lognormal,1200,0.0,0.0,True

@@ -1,0 +1,126 @@
+project:
+  name: Autonomous Vehicle Sensor Failure Prediction and Recovery
+  seed: 42
+  simulator: CARLA
+  simulator_version: "0.9.10"
+
+simulation:
+  synchronous_mode: true
+  fixed_delta_seconds: 0.1
+  frequency_hz: 10
+  episode_duration_seconds: 120
+  moving_vehicle: true
+
+  camera:
+    enabled: true
+    width: 400
+    height: 300
+
+  lidar:
+    enabled: true
+
+  radar:
+    enabled: true
+
+scenarios:
+  training_maps:
+    - Town01
+    - Town03
+
+  validation_maps:
+    - Town01
+    - Town03
+
+  in_distribution_test_maps:
+    - Town01
+    - Town03
+
+  unseen_test_maps:
+    - Town02
+    - Town04
+    - Town05
+
+  training_weather:
+    - ClearNoon
+    - CloudyNoon
+    - WetNoon
+    - HardRainNoon
+
+  unseen_weather:
+    - WetCloudySunset
+    - HardRainSunset
+
+faults:
+  injection_type: controlled_synthetic
+  mechanisms:
+    - healthy
+    - temporary_dropout
+    - intermittent_failure
+    - progressive_degradation
+    - recurrent_failure
+    - correlated_multi_sensor_failure
+
+prediction:
+  history_window_seconds: 6
+  forecast_horizon_seconds: 2
+  sampling_frequency_hz: 10
+  history_window_frames: 60
+  forecast_horizon_frames: 20
+  target: new_sensor_failure_after_recovery
+
+recovery:
+  consecutive_healthy_frames: 5
+  minimum_healthy_seconds: 0.5
+  safety_override: true
+  failure_history_enabled: true
+
+models:
+  - reactive_supervisor
+  - fixed_recovery_threshold
+  - logistic_regression
+  - standard_lstm
+  - dynamic_simplex_inspired
+  - proposed_history_aware_framework
+
+evaluation:
+  prediction_metrics:
+    - precision
+    - recall
+    - f1
+    - pr_auc
+    - roc_auc
+    - brier_score
+    - false_alarm_rate
+    - warning_lead_time
+
+  recovery_metrics:
+    - premature_recovery_rate
+    - post_recovery_failure_rate
+    - recovery_latency
+    - controller_switch_count
+    - fallback_duration
+    - collision_rate
+    - route_completion
+    - inference_latency
+
+  statistical_metrics:
+    - mean
+    - standard_deviation
+    - confidence_interval
+
+  training_seeds: [42, 43, 44]
+  validation_seeds: [45, 46]
+  test_seeds: [47, 48, 49, 50, 51]
+
+  split_unit: complete_episode
+  prevent_data_leakage: true
+  paired_scenario_comparison: true
+
+baseline:
+  repository: https://github.com/BaitingLuo/Dynamic_Simplex
+  commit: cd94fa4aa2cdfe4bf7fa1d67924e4291c4bf4cfb
+  original_repository_preserved: true
+  exact_reproduction_available: false
+  missing_lbc_checkpoint: true
+  missing_vae_checkpoint: true
+  comparison_type: documented_adaptation

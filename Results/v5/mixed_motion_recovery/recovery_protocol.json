@@ -1,0 +1,69 @@
+{
+    "step": "88F",
+    "baseline": "frozen_v4",
+    "candidates": {
+        "frozen_v4": {
+            "risk_source": "v4",
+            "dwell_frames": 5,
+            "risk_threshold": 0.2
+        },
+        "v5_d5_r0.15": {
+            "risk_source": "v5",
+            "dwell_frames": 5,
+            "risk_threshold": 0.15
+        },
+        "v5_d5_r0.20": {
+            "risk_source": "v5",
+            "dwell_frames": 5,
+            "risk_threshold": 0.2
+        },
+        "v5_d5_r0.25": {
+            "risk_source": "v5",
+            "dwell_frames": 5,
+            "risk_threshold": 0.25
+        },
+        "v5_d8_r0.15": {
+            "risk_source": "v5",
+            "dwell_frames": 8,
+            "risk_threshold": 0.15
+        },
+        "v5_d8_r0.20": {
+            "risk_source": "v5",
+            "dwell_frames": 8,
+            "risk_threshold": 0.2
+        },
+        "v5_d8_r0.25": {
+            "risk_source": "v5",
+            "dwell_frames": 8,
+            "risk_threshold": 0.25
+        },
+        "v5_d10_r0.20": {
+            "risk_source": "v5",
+            "dwell_frames": 10,
+            "risk_threshold": 0.2
+        },
+        "v5_d10_r0.25": {
+            "risk_source": "v5",
+            "dwell_frames": 10,
+            "risk_threshold": 0.25
+        },
+        "v5_d10_r0.30": {
+            "risk_source": "v5",
+            "dwell_frames": 10,
+            "risk_threshold": 0.3
+        }
+    },
+    "minimum_fallback_rate_reduction": 0.005,
+    "unsafe_frames_must_not_increase": true,
+    "parent_unsafe_constraint": true,
+    "fault_domain_unsafe_constraint": true,
+    "normal_operation_must_not_decrease": true,
+    "healthy_withholding_must_not_increase": true,
+    "premature_restoration_count_must_not_increase": true,
+    "premature_restoration_rate_must_not_increase": true,
+    "fallback_must_not_increase_in_either_broad_domain": true,
+    "v5_calibration": "parent_heldout",
+    "scope": "development_offline_replay",
+    "independent_test_used": false,
+    "deployment_approved": false
+}

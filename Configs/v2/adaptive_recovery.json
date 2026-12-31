@@ -1,0 +1,10 @@
+{
+  "policy": "original",
+  "parameters": {
+    "dwell_frames": 5,
+    "risk_threshold": 0.2
+  },
+  "adaptive_selected": false,
+  "selection_split": "validation",
+  "independent_test_required": true
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "CPU technical smoke only, no live simulator trials",
+  "all_policies_passed": true,
+  "policies": [
+    {
+      "policy": "fixed_rule",
+      "observations": 180,
+      "restoration_events": 2,
+      "observable_fault_override": true
+    },
+    {
+      "policy": "short_history_predictive",
+      "observations": 180,
+      "restoration_events": 2,
+      "observable_fault_override": true
+    },
+    {
+      "policy": "proposed_v3",
+      "observations": 180,
+      "restoration_events": 2,
+      "observable_fault_override": true
+    },
+    {
+      "policy": "proposed_v4",
+      "observations": 180,
+      "restoration_events": 2,
+      "observable_fault_override": true
+    },
+    {
+      "policy": "v5_threshold_ref",
+      "observations": 180,
+      "restoration_events": 3,
+      "observable_fault_override": true
+    },
+    {
+      "policy": "v6_sensor_specific",
+      "observations": 180,
+      "restoration_events": 3,
+      "observable_fault_override": true
+    }
+  ],
+  "deterministic_fault_schedule": true,
+  "range_heuristic_tests": true,
+  "protocol_integrity": true
+}

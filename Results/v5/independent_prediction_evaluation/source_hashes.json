@@ -1,0 +1,16 @@
+{
+    "Models/baseline_prediction/gradient_boosting.joblib": "82baade1f14a5dda277883d20948d2c81d22018f4b8a79282439a4be92531839",
+    "Models/v4/selected_predictor.joblib": "0dbe34a766de60495a934937edf48db7552af7a88571b7918c364cc6c0900e9f",
+    "Models/v5/mixed_motion/v5_combined.joblib": "7e9c00c26c88ea4a630fae8949c345ab9126c3d2fa7111b96dafec8321d0cfbc",
+    "Models/v4/calibration.json": "fe5d5d71086f7d08d2e4aa7bc64c4d3ad38f21a31498d2b247bedb0a5c59bdab",
+    "Models/v5/mixed_motion_calibration/v5_combined.json": "1d3adea2266be92fcf7a0a53b97d73be2d06bbafebc05f9b59f9ac6b9ccad3e6",
+    "Datasets/processed/v5/final_independent_prediction/dataset_manifest.csv": "bf68028940ec473c893d6c47cbe757605639f89ff2ee770494c64667b3097ba5",
+    "Results/v5/independent_prediction_protocol/frozen_artifacts.json": "76fbe528f99d4b749528ec02bbade5282200d1f350340f53e1641b7e3d615c4c",
+    "Results/v5/independent_prediction_dataset/generated_artifact_hashes.json": "c0f4df7b194bb3f49d1ee79aa5b7e104718ab99b7a1d5d950ef5b118b5e9f625",
+    "Results/v5/independent_prediction_dataset/verification.json": "6d9e088a7999ddc5d392e310962f91fddca3f235eda1161f6887da04bdddc1bc",
+    "Configs/v5/final_prediction_protocol.json": "107b5cfa512a1b090a993d089294fda64a86617688e570dba6bfe7b42626d0f3",
+    "Scripts/v4/recurrence_hazard_features.py": "9b29bf9df62656baebd562d0a3be275ff8e930459c77708d5e5a90c836731a8c",
+    "Scripts/recurrence_memory.py": "762675df6d19364fd19396e1356dec875a8fdb855c04f72a02665adc725727e5",
+    "Scripts/v3/risk_calibration.py": "929322e7343ce5d7df994d85fe6f489c75aa7dd1ff9153607837cb6800a50411",
+    "Scripts/v5/evaluate_final_predictions.py": "eac50b5e7818704d8952c43d26ab3dcdf6ffe2e8751e8ee2647cf7838c75b7ac"
+}

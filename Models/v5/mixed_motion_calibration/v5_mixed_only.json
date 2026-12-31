@@ -1,0 +1,93 @@
+{
+    "model": "v5_mixed_only",
+    "method": "sensor_specific_platt",
+    "sensors": {
+        "camera": {
+            "method": "platt",
+            "coefficient": 0.7531544740359981,
+            "intercept": -0.48327579397443876
+        },
+        "lidar": {
+            "method": "platt",
+            "coefficient": 0.764901384559224,
+            "intercept": -0.3623312850532399
+        },
+        "radar": {
+            "method": "platt",
+            "coefficient": 0.6556796692798804,
+            "intercept": -0.5774433537507861
+        }
+    },
+    "folds": {
+        "0": {
+            "camera": {
+                "method": "platt",
+                "coefficient": 0.7331997821236648,
+                "intercept": -0.4675533834501518
+            },
+            "lidar": {
+                "method": "platt",
+                "coefficient": 0.8004066799422417,
+                "intercept": -0.3158558830616131
+            },
+            "radar": {
+                "method": "platt",
+                "coefficient": 0.6239316234805701,
+                "intercept": -0.6428530638140028
+            }
+        },
+        "1": {
+            "camera": {
+                "method": "platt",
+                "coefficient": 0.7742464806018206,
+                "intercept": -0.43603525554447387
+            },
+            "lidar": {
+                "method": "platt",
+                "coefficient": 0.7373816384354226,
+                "intercept": -0.37101698354313367
+            },
+            "radar": {
+                "method": "platt",
+                "coefficient": 0.6018188580734177,
+                "intercept": -0.6487840753676378
+            }
+        },
+        "2": {
+            "camera": {
+                "method": "platt",
+                "coefficient": 0.7595590861666135,
+                "intercept": -0.514959541609118
+            },
+            "lidar": {
+                "method": "platt",
+                "coefficient": 0.7640649774289352,
+                "intercept": -0.39858271277342544
+            },
+            "radar": {
+                "method": "platt",
+                "coefficient": 0.6744617871487885,
+                "intercept": -0.5340036912387983
+            }
+        },
+        "3": {
+            "camera": {
+                "method": "platt",
+                "coefficient": 0.7412949230711972,
+                "intercept": -0.5228341014999138
+            },
+            "lidar": {
+                "method": "platt",
+                "coefficient": 0.7619922968858183,
+                "intercept": -0.3587188977245937
+            },
+            "radar": {
+                "method": "platt",
+                "coefficient": 0.7265535565999816,
+                "intercept": -0.4779832356653591
+            }
+        }
+    },
+    "scope": "development_validation",
+    "model_sha256": "42e23993b961a4e7c4cfcc0415e783a948297e902fa0bcc4de38fa9d390316cf"
+}

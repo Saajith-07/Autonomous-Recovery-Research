@@ -1,0 +1,5 @@
+method,recovery_brier,pooled_brier_pass,domain_brier_pass,ap_pass,passes_screen
+global_isotonic,0.13877168117680927,True,False,False,False
+global_platt,0.1387778460864973,True,False,True,False
+sensor_platt,0.13881088640425415,False,False,False,False
+sensor_isotonic,0.13889955355026304,False,False,False,False

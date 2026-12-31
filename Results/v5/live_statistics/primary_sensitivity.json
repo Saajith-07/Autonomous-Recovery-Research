@@ -1,0 +1,10 @@
+{
+    "comparison": "V4 versus short-history",
+    "metric": "route_progress",
+    "scenario_clusters": 56,
+    "mean_difference": -0.3828397212543554,
+    "ci_lower": -0.43074912891986067,
+    "ci_upper": -0.33710801393728224,
+    "p_value": 1.999960000799984e-05,
+    "classification": "Scenario-level sensitivity analysis"
+}

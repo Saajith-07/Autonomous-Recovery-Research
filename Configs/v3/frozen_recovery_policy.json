@@ -1,0 +1,38 @@
+{
+    "selection_split": "grouped_validation",
+    "selected_policy": {
+        "name": "fallback_0.2_0.35_10",
+        "supervisor": "fallback_aware",
+        "risk_source": "calibrated",
+        "parameters": {
+            "dwell_frames": 5,
+            "risk_threshold": 0.2,
+            "fallback_threshold": 0.35,
+            "fallback_dwell_frames": 10,
+            "confirmation_frames": 3
+        }
+    },
+    "diagnostic_policy": {
+        "name": "fallback_0.2_0.35_10",
+        "supervisor": "fallback_aware",
+        "risk_source": "calibrated",
+        "parameters": {
+            "dwell_frames": 5,
+            "risk_threshold": 0.2,
+            "fallback_threshold": 0.35,
+            "fallback_dwell_frames": 10,
+            "confirmation_frames": 3
+        }
+    },
+    "constraints": {
+        "maximum_unsafe_frames": 53,
+        "maximum_premature_rate": 0.20873239436619717,
+        "maximum_premature_count": 112,
+        "minimum_normal_rate": 0.6399652777777778,
+        "maximum_healthy_withholding": 16811,
+        "fallback_rate_must_improve": true
+    },
+    "calibrator_path": "Models/v3/calibration/proposed_v1.json",
+    "improved_policy_selected": true,
+    "independent_live_testing_required": true
+}

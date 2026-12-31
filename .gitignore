@@ -1,0 +1,21 @@
+# Local environments and generated caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+CARLA/
+carla_0910/
+v6_runtime/
+Results/v6_live/trials/
+*.lock
+*.tmp

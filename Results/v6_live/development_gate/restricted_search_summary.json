@@ -1,0 +1,77 @@
+{
+  "scope": "development only",
+  "baseline": {
+    "unsafe": 3293,
+    "withheld": 92469,
+    "premature": 445,
+    "evaluable": 2779,
+    "normal": 145949,
+    "fallback": 37043,
+    "observable_trusted": 0
+  },
+  "selected_oof": {
+    "unsafe": 3293,
+    "withheld": 92469,
+    "premature": 445,
+    "evaluable": 2779,
+    "normal": 145949,
+    "fallback": 37043,
+    "observable_trusted": 0
+  },
+  "selected_frozen_calibration": {
+    "unsafe": 3293,
+    "withheld": 92469,
+    "premature": 445,
+    "evaluable": 2779,
+    "normal": 145949,
+    "fallback": 37043,
+    "observable_trusted": 0
+  },
+  "oof_gate": {
+    "fallback": false,
+    "aggregate": true,
+    "parent": true,
+    "fault_domain": true,
+    "withheld": true,
+    "premature": true,
+    "premature_rate": true,
+    "normal": true,
+    "broad_domain_fallback": true,
+    "observable_quarantine": true
+  },
+  "frozen_apparent_gate": {
+    "fallback": false,
+    "aggregate": true,
+    "parent": true,
+    "fault_domain": true,
+    "withheld": true,
+    "premature": true,
+    "premature_rate": true,
+    "normal": true,
+    "broad_domain_fallback": true,
+    "observable_quarantine": true
+  },
+  "selected": [
+    {
+      "head": "v4",
+      "dwell": 5,
+      "threshold": 0.2
+    },
+    {
+      "head": "v4",
+      "dwell": 5,
+      "threshold": 0.2
+    },
+    {
+      "head": "v4",
+      "dwell": 5,
+      "threshold": 0.2
+    }
+  ],
+  "combinations": 576,
+  "feasible_oof": 0,
+  "technical_baseline_exact": true,
+  "eligible_action_targets": 371308,
+  "deployment_approved": false,
+  "independent_test_required": true
+}

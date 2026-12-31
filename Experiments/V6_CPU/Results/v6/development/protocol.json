@@ -1,0 +1,71 @@
+{
+  "scope": "exploratory development only; prior validation results known",
+  "train_parents": 24,
+  "validation_parents": 16,
+  "features": "69 original vs 108 original+39 causal extras",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "parameters": {
+    "learning_rate": 0.08,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 80,
+    "l2_regularization": 2.0,
+    "early_stopping": false
+  },
+  "methods": [
+    "baseline69",
+    "enhanced108"
+  ],
+  "primary": "validation AP (paired), secondary common-shock proxy scenario AP and Brier",
+  "policy_grid": [
+    [
+      "v4",
+      0.2,
+      5,
+      0
+    ],
+    [
+      "v6_only",
+      0.15,
+      5,
+      0
+    ],
+    [
+      "v6_only",
+      0.2,
+      5,
+      0
+    ],
+    [
+      "v6_only",
+      0.25,
+      5,
+      0
+    ],
+    [
+      "rescue",
+      0.2,
+      5,
+      0.05
+    ],
+    [
+      "rescue",
+      0.2,
+      5,
+      0.1
+    ],
+    [
+      "rescue",
+      0.2,
+      10,
+      0.1
+    ]
+  ],
+  "gate": ">=1pp fallback reduction; no increase unsafe aggregate/parent/fault-domain, premature count/rate, withheld frames or broad-domain fallback; no normal-mode loss; all observable faults quarantined",
+  "not_independent_test": true,
+  "script_sha256": "b707849a9310414819224a3e18d26b2cd75042d20117c5bb6eb028f3c6ac1278"
+}

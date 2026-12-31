@@ -1,0 +1,15 @@
+{
+  "episode_count": 120,
+  "parent_count": 30,
+  "frame_count": 144000,
+  "sensor_frames": 432000,
+  "target_count": 256315,
+  "all_parent_telemetry_and_report_hashes_verified": true,
+  "causality_prefix_checks": 4,
+  "online_supervisor_equivalence_checks": 20,
+  "all_observed_faults_quarantined": true,
+  "training_modified": false,
+  "thresholds_modified": false,
+  "live_closed_loop": false,
+  "original_dynamic_simplex_reproduced": false
+}

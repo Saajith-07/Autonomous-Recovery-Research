@@ -1,0 +1,13 @@
+{
+    "selected_policy": "frozen_v4",
+    "configuration": {
+        "risk_source": "v4",
+        "dwell_frames": 5,
+        "risk_threshold": 0.2
+    },
+    "development_gate_passed": false,
+    "predictor_path": "Models/v4/selected_predictor.joblib",
+    "calibration_path": "Models/v4/calibration.json",
+    "independent_validation_required": true,
+    "deployment_approved": false
+}

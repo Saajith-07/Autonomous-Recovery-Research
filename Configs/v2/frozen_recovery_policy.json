@@ -1,0 +1,52 @@
+{
+  "name": "original",
+  "predictor": "original",
+  "supervisor": "fixed",
+  "parameters": {
+    "dwell_frames": 5,
+    "risk_threshold": 0.2
+  },
+  "checkpoint_path": "Models/proposed/history_aware_recurrence.joblib",
+  "checkpoint_sha256": "9306f9daebe92179fdde64cea3a5dd416c439c2f26302e4769c0f9405d1cee02",
+  "include_memory": true,
+  "selection_split": "validation",
+  "weight_settings": {
+    "original_weights": [
+      5,
+      20,
+      0.1
+    ],
+    "high_unsafe_penalty": [
+      10,
+      20,
+      0.1
+    ],
+    "high_recurrence_penalty": [
+      5,
+      40,
+      0.1
+    ],
+    "low_recurrence_penalty": [
+      5,
+      10,
+      0.1
+    ],
+    "high_availability_penalty": [
+      5,
+      20,
+      0.2
+    ],
+    "low_availability_penalty": [
+      5,
+      20,
+      0.05
+    ],
+    "availability_priority": [
+      1,
+      5,
+      0.3
+    ]
+  },
+  "improved_policy_selected": false,
+  "new_independent_test_required": true
+}

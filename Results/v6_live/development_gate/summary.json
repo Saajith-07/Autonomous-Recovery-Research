@@ -1,0 +1,76 @@
+{
+  "scope": "exploratory development, exact finite parameter grid; original gate unchanged",
+  "combinations": 3375000,
+  "additive_pass": 463,
+  "all_gate_pass": 29,
+  "selected": [
+    {
+      "head": "action",
+      "dwell": 8,
+      "threshold": 0.175
+    },
+    {
+      "head": "both_max",
+      "dwell": 5,
+      "threshold": 0.275
+    },
+    {
+      "head": "v4",
+      "dwell": 8,
+      "threshold": 0.2
+    }
+  ],
+  "baseline": {
+    "unsafe": 3293,
+    "withheld": 92469,
+    "premature": 445,
+    "evaluable": 2779,
+    "normal": 145949,
+    "fallback": 37043,
+    "observable_trusted": 0
+  },
+  "selected_oof": {
+    "unsafe": 3170,
+    "withheld": 81975,
+    "premature": 445,
+    "evaluable": 2855,
+    "normal": 151016,
+    "fallback": 32804,
+    "observable_trusted": 0
+  },
+  "selected_frozen_calibration": {
+    "unsafe": 3169,
+    "withheld": 81899,
+    "premature": 445,
+    "evaluable": 2859,
+    "normal": 150977,
+    "fallback": 32692,
+    "observable_trusted": 0
+  },
+  "oof_gate": {
+    "fallback": true,
+    "aggregate": true,
+    "parent": true,
+    "fault_domain": true,
+    "withheld": true,
+    "premature": true,
+    "premature_rate": true,
+    "normal": true,
+    "broad_domain_fallback": true,
+    "observable_quarantine": true
+  },
+  "frozen_apparent_gate": {
+    "fallback": true,
+    "aggregate": true,
+    "parent": true,
+    "fault_domain": true,
+    "withheld": true,
+    "premature": true,
+    "premature_rate": true,
+    "normal": true,
+    "broad_domain_fallback": true,
+    "observable_quarantine": true
+  },
+  "deployment_approved": false,
+  "independent_test_required": true
+}

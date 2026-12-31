@@ -1,0 +1,10 @@
+policy,fallback_reduction_pp,fallback_improvement,unsafe_total,unsafe_per_parent,unsafe_per_fault_domain,normal_operation,healthy_withholding,premature_count,premature_rate,fallback_broad_domains,feasible
+v5_d10_r0.20,0.28162202380952184,False,True,False,False,True,True,True,True,False,False
+v5_d10_r0.25,3.2630208333333326,True,False,False,False,True,True,False,False,True,False
+v5_d10_r0.30,4.5502232142857135,True,False,False,False,True,True,False,False,True,False
+v5_d5_r0.15,-7.530133928571428,False,True,True,False,False,False,True,True,False,False
+v5_d5_r0.20,1.6789434523809517,True,False,False,False,True,True,True,True,True,False
+v5_d5_r0.25,4.853794642857142,True,False,False,False,True,True,False,False,True,False
+v5_d8_r0.15,-8.304315476190476,False,True,True,True,False,False,True,True,False,False
+v5_d8_r0.20,0.8385416666666645,True,True,False,False,True,True,True,True,True,False
+v5_d8_r0.25,3.9025297619047605,True,False,False,False,True,True,False,False,True,False

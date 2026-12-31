@@ -1,0 +1,28 @@
+{
+  "sensor_order": [
+    "camera",
+    "lidar",
+    "radar"
+  ],
+  "calibrators": [
+    {
+      "method": "platt",
+      "coefficient": 1.0314162413163181,
+      "intercept": -0.07006487760537844,
+      "fit_targets": 141206
+    },
+    {
+      "method": "platt",
+      "coefficient": 1.0580365338455866,
+      "intercept": 0.02587409338786641,
+      "fit_targets": 127675
+    },
+    {
+      "method": "platt",
+      "coefficient": 0.9216571912858591,
+      "intercept": -0.18620614861362653,
+      "fit_targets": 102427
+    }
+  ],
+  "fit_scope": "all eligible development validation targets; no independent test used"
+}

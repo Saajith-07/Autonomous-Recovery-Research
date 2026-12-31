@@ -1,0 +1,10 @@
+{
+    "matched_targets": 266809,
+    "positive_rate": 0.34067441503097723,
+    "v4_ap": 0.38634616175211084,
+    "baseline_ap": 0.36625904644737844,
+    "ci_lower": 0.007959866131791659,
+    "ci_upper": 0.03419003014119826,
+    "valid_replicates": 5000,
+    "scope": "exploratory_sensitivity_analysis"
+}

@@ -1,0 +1,7 @@
+policy,passed,feasible,fallback,aggregate,parent,fault_domain,withheld,premature,premature_rate,normal,broad_domain_fallback,observable_quarantine
+rescue_t0.2_d10_m0.1,5,False,True,True,False,False,True,False,False,False,True,True
+rescue_t0.2_d5_m0.05,5,False,True,False,False,False,True,False,False,True,True,True
+rescue_t0.2_d5_m0.1,5,False,True,False,False,False,True,False,False,True,True,True
+v6_only_t0.15_d5_m0,6,False,False,True,True,True,False,True,True,False,False,True
+v6_only_t0.25_d5_m0,5,False,True,False,False,False,True,False,False,True,True,True
+v6_only_t0.2_d5_m0,8,False,True,True,False,False,True,True,True,True,True,True

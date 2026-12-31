@@ -1,0 +1,13 @@
+{
+    "independent_parents": 30,
+    "recorded_control_frames": 36000,
+    "verified_fault_schedules": 120,
+    "planned_derived_sensor_observations": 432000,
+    "technical_failure_attempts": 1,
+    "raw_collection_integrity_verified": true,
+    "fault_schedule_integrity_verified": true,
+    "model_retraining_performed": false,
+    "test_based_model_selection_performed": false,
+    "derived_final_dataset_generated": false,
+    "final_prediction_evaluation_completed": false
+}

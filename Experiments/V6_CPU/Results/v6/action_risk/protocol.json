@@ -1,0 +1,90 @@
+{
+  "scope": "development only, exploratory; previous development outcomes known",
+  "target": "active injected fault OR injected onset in next 20 frames",
+  "population": "observably healthy, previous observed fault, at least 5 consecutive healthy frames, complete horizon; includes missed active faults",
+  "comparison": "action-risk HGB 69 vs 108 features, V4 and V5 recurrence scores on same action targets",
+  "parameters": {
+    "learning_rate": 0.08,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 80,
+    "l2_regularization": 2.0,
+    "early_stopping": false
+  },
+  "seed": 42,
+  "grid": [
+    [
+      "v4",
+      0.1,
+      5,
+      0.0
+    ],
+    [
+      "v4",
+      0.15,
+      5,
+      0.0
+    ],
+    [
+      "v4",
+      0.2,
+      5,
+      0.0
+    ],
+    [
+      "v4",
+      0.25,
+      5,
+      0.0
+    ],
+    [
+      "v4",
+      0.3,
+      5,
+      0.0
+    ],
+    [
+      "v6_only",
+      0.1,
+      5,
+      0.0
+    ],
+    [
+      "v6_only",
+      0.15,
+      5,
+      0.0
+    ],
+    [
+      "v6_only",
+      0.2,
+      5,
+      0.0
+    ],
+    [
+      "v6_only",
+      0.25,
+      5,
+      0.0
+    ],
+    [
+      "v6_only",
+      0.3,
+      5,
+      0.0
+    ],
+    [
+      "rescue",
+      0.2,
+      5,
+      0.05
+    ],
+    [
+      "rescue",
+      0.2,
+      5,
+      0.1
+    ]
+  ],
+  "acceptance": "original 10 safety/availability constraints, min 1 pp fallback reduction, no promotion without fresh confirmation"
+}

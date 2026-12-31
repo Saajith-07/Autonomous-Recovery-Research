@@ -1,0 +1,53 @@
+{
+    "fit_split": "train",
+    "fit_episode_ids": [
+        "train_Town01_ClearNoon_42",
+        "train_Town01_CloudyNoon_42",
+        "train_Town01_CloudyNoon_43",
+        "train_Town01_WetNoon_43",
+        "train_Town01_WetNoon_44",
+        "train_Town01_HardRainNoon_44",
+        "train_Town03_CloudyNoon_42",
+        "train_Town03_WetNoon_42",
+        "train_Town03_WetNoon_43",
+        "train_Town03_HardRainNoon_43",
+        "train_Town03_HardRainNoon_44",
+        "train_Town03_ClearNoon_44"
+    ],
+    "sensor_parameters": {
+        "camera": {
+            "quality": {
+                "median": 4.113226174076634,
+                "scale": 0.1817805548975464
+            },
+            "bytes": {
+                "median": 13.081543466215237,
+                "scale": 0.1
+            }
+        },
+        "lidar": {
+            "quality": {
+                "median": 7.27931883541462,
+                "scale": 0.1
+            },
+            "bytes": {
+                "median": 10.051260796825561,
+                "scale": 0.1
+            }
+        },
+        "radar": {
+            "quality": {
+                "median": 4.248495242049359,
+                "scale": 0.22631312607548892
+            },
+            "bytes": {
+                "median": 7.007600613951853,
+                "scale": 0.22936784608040472
+            }
+        }
+    },
+    "speed": {
+        "median": 12.451969449864276,
+        "scale": 0.10416555771491964
+    }
+}
